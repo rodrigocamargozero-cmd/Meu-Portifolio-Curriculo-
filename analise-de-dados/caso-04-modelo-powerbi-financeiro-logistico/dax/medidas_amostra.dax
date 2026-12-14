@@ -1,0 +1,320 @@
+// Amostra das medidas DAX do modelo financeiro e logístico.
+// Dados de exemplo 100% fictícios. O modelo completo faz parte de um produto pago.
+
+// ======================================================================
+// Pasta: 0 Parâmetros
+// ======================================================================
+
+// Ano da aba Config.
+// formato: 0
+Ano da análise = MAX ( dConfig[Ano] )
+
+// Tudo até esta data é realizado.
+// formato: dd/mm/yyyy
+Data-base = MAX ( dConfig[DataBase] )
+
+// formato: dd/mm/yyyy
+Início do ano = DATE ( [Ano da análise], 1, 1 )
+
+// formato: dd/mm/yyyy
+Fim do mês da data-base = EOMONTH ( [Data-base], 0 )
+
+// Meses fechados do ano até a data-base (base das médias dos indicadores).
+// formato: 0
+Meses realizados =
+VAR vAno = [Ano da análise]
+VAR vDataBase = [Data-base]
+VAR vFimRealizado = IF ( vDataBase = EOMONTH ( vDataBase, 0 ), vDataBase, EOMONTH ( vDataBase, -1 ) )
+VAR vMeses = ( YEAR ( vFimRealizado ) - vAno ) * 12 + MONTH ( vFimRealizado )
+RETURN MAX ( 0, MIN ( 12, vMeses ) )
+
+// formato: dd/mm/yyyy
+Fim dos meses realizados = EOMONTH ( [Início do ano], [Meses realizados] - 1 )
+
+// Meses fechados do ano da análise que estão no filtro atual (usado na depreciação por veículo).
+// formato: 0
+Meses realizados no filtro =
+VAR vAno = [Ano da análise]
+VAR vDataBase = [Data-base]
+RETURN
+    COUNTROWS (
+        FILTER (
+            VALUES ( dCalendario[MesInicio] ),
+            YEAR ( dCalendario[MesInicio] ) = vAno
+                && EOMONTH ( dCalendario[MesInicio], 0 ) <= vDataBase
+        )
+    ) + 0
+
+// formato: \R$ #,##0.00
+Saldo mínimo desejado = MAX ( dConfig[SaldoMinimo] )
+
+// formato: 0.0%
+Meta de entregas no prazo = MAX ( dConfig[MetaSLA] )
+
+Título do painel = "Painel de gestão · " & MAX ( dConfig[Empresa] )
+
+Subtítulo do painel =
+VAR vMes = CALCULATE ( MAX ( dCalendario[Mes] ), REMOVEFILTERS ( dCalendario ), dCalendario[MesBase] = "Sim" )
+RETURN "Mês de referência: " & vMes & "   ·   realizado até " & FORMAT ( [Data-base], "dd/mm/yyyy" ) & "   ·   valores em R$"
+
+
+// ======================================================================
+// Pasta: 1 DRE
+// ======================================================================
+
+// Soma dos lançamentos no filtro atual, pela data de competência.
+// formato: \R$ #,##0.00
+Valor lançado = SUM ( fLancamentos[Valor] )
+
+// formato: \R$ #,##0.00
+Receita bruta = CALCULATE ( [Valor lançado], fLancamentos[Grupo] = "Receita bruta" )
+
+// formato: \R$ #,##0.00
+Deduções = CALCULATE ( [Valor lançado], fLancamentos[Grupo] = "Deduções" )
+
+// formato: \R$ #,##0.00
+Custos variáveis = CALCULATE ( [Valor lançado], fLancamentos[Grupo] = "Custos variáveis" )
+
+// formato: \R$ #,##0.00
+Despesas fixas = CALCULATE ( [Valor lançado], fLancamentos[Grupo] = "Despesas fixas" )
+
+// formato: \R$ #,##0.00
+Depreciação = CALCULATE ( [Valor lançado], fLancamentos[Grupo] = "Depreciação" )
+
+// formato: \R$ #,##0.00
+Receitas financeiras = CALCULATE ( [Valor lançado], fLancamentos[Grupo] = "Receitas financeiras" )
+
+// formato: \R$ #,##0.00
+Despesas financeiras = CALCULATE ( [Valor lançado], fLancamentos[Grupo] = "Despesas financeiras" )
+
+// formato: \R$ #,##0.00
+IR e CSLL = CALCULATE ( [Valor lançado], fLancamentos[Grupo] = "IR e CSLL" )
+
+// formato: \R$ #,##0.00
+Receita líquida = [Receita bruta] - [Deduções]
+
+// formato: \R$ #,##0.00
+Margem de contribuição = [Receita líquida] - [Custos variáveis]
+
+// Sobre a receita bruta, como na planilha.
+// formato: 0.0%
+Margem de contribuição % = DIVIDE ( [Margem de contribuição], [Receita bruta] )
+
+// formato: \R$ #,##0.00
+EBITDA = [Margem de contribuição] - [Despesas fixas]
+
+// formato: 0.0%
+EBITDA % = DIVIDE ( [EBITDA], [Receita bruta] )
+
+// Lucro operacional.
+// formato: \R$ #,##0.00
+EBIT = [EBITDA] - [Depreciação]
+
+// formato: \R$ #,##0.00
+Lucro antes do IR = [EBIT] + [Receitas financeiras] - [Despesas financeiras]
+
+// formato: \R$ #,##0.00
+Lucro líquido = [Lucro antes do IR] - [IR e CSLL]
+
+// formato: 0.0%
+Lucro líquido % = DIVIDE ( [Lucro líquido], [Receita bruta] )
+
+// Para a matriz da DRE: linhas de dLinhaDRE[Linha], colunas de dCalendario[Mes].
+// formato: \R$ #,##0.00 · formato dinâmico: IF ( SELECTEDVALUE ( dLinhaDRE[Formato] ) = "Percentual", "0.0%", "\R$ #,##0.00" )
+Valor da linha da DRE =
+SWITCH (
+    SELECTEDVALUE ( dLinhaDRE[Codigo] ),
+    "RB", [Receita bruta],
+    "DED", [Deduções],
+    "RL", [Receita líquida],
+    "CV", [Custos variáveis],
+    "MC", [Margem de contribuição],
+    "MCP", [Margem de contribuição %],
+    "FX", [Despesas fixas],
+    "EBITDA", [EBITDA],
+    "EBITDAP", [EBITDA %],
+    "DEP", [Depreciação],
+    "EBIT", [EBIT],
+    "RF", [Receitas financeiras],
+    "DF", [Despesas financeiras],
+    "LAIR", [Lucro antes do IR],
+    "IR", [IR e CSLL],
+    "LL", [Lucro líquido],
+    "LLP", [Lucro líquido %]
+)
+
+
+// ======================================================================
+// Pasta: 2 Caixa
+// ======================================================================
+
+// Pela data do caixa (pagamento ou, se em aberto, vencimento). Vencidos ficam de fora, como na planilha.
+// formato: \R$ #,##0.00
+Valor no caixa =
+CALCULATE (
+    [Valor lançado],
+    USERELATIONSHIP ( fLancamentos[DataCaixa], dCalendario[Data] ),
+    fLancamentos[Situacao] IN { "Realizado", "A vencer" }
+)
+
+// formato: \R$ #,##0.00
+Recebimentos de clientes = CALCULATE ( [Valor no caixa], fLancamentos[Grupo] = "Receita bruta" )
+
+// formato: \R$ #,##0.00
+Receitas financeiras recebidas = CALCULATE ( [Valor no caixa], fLancamentos[Grupo] = "Receitas financeiras" )
+
+// formato: \R$ #,##0.00
+Empréstimos recebidos = CALCULATE ( [Valor no caixa], fLancamentos[Grupo] = "Empréstimos captados" )
+
+// formato: \R$ #,##0.00
+Impostos pagos = CALCULATE ( [Valor no caixa], fLancamentos[Grupo] = "Deduções" )
+
+// formato: \R$ #,##0.00
+Custos variáveis pagos = CALCULATE ( [Valor no caixa], fLancamentos[Grupo] = "Custos variáveis" )
+
+// formato: \R$ #,##0.00
+Despesas fixas pagas = CALCULATE ( [Valor no caixa], fLancamentos[Grupo] = "Despesas fixas" )
+
+// formato: \R$ #,##0.00
+Despesas financeiras pagas = CALCULATE ( [Valor no caixa], fLancamentos[Grupo] = "Despesas financeiras" )
+
+// formato: \R$ #,##0.00
+IR e CSLL pagos = CALCULATE ( [Valor no caixa], fLancamentos[Grupo] = "IR e CSLL" )
+
+// formato: \R$ #,##0.00
+Investimentos pagos = CALCULATE ( [Valor no caixa], fLancamentos[Grupo] = "Investimentos" )
+
+// formato: \R$ #,##0.00
+Amortização de empréstimos = CALCULATE ( [Valor no caixa], fLancamentos[Grupo] = "Amortização de empréstimos" )
+
+// formato: \R$ #,##0.00
+Entradas de caixa = [Recebimentos de clientes] + [Receitas financeiras recebidas] + [Empréstimos recebidos]
+
+// formato: \R$ #,##0.00
+Saídas de caixa =
+[Impostos pagos] + [Custos variáveis pagos] + [Despesas fixas pagas] + [Despesas financeiras pagas]
+    + [IR e CSLL pagos] + [Investimentos pagos] + [Amortização de empréstimos]
+
+// formato: \R$ #,##0.00
+Geração de caixa operacional =
+[Recebimentos de clientes] + [Receitas financeiras recebidas]
+    - ( [Impostos pagos] + [Custos variáveis pagos] + [Despesas fixas pagas] + [Despesas financeiras pagas] + [IR e CSLL pagos] )
+
+// formato: \R$ #,##0.00
+Variação do caixa = [Entradas de caixa] - [Saídas de caixa]
+
+// Saldo de 1º de janeiro (Config) mais a variação acumulada até o fim do período. Só para o ano da análise.
+// formato: \R$ #,##0.00
+Saldo final de caixa =
+VAR vInicio = [Início do ano]
+VAR vFim = MAX ( dCalendario[Data] )
+RETURN
+    IF (
+        YEAR ( vFim ) = [Ano da análise],
+        MAX ( dConfig[SaldoInicial] )
+            + CALCULATE (
+                [Variação do caixa],
+                REMOVEFILTERS ( dCalendario ),
+                dCalendario[Data] >= vInicio,
+                dCalendario[Data] <= vFim
+            )
+    )
+
+// formato: \R$ #,##0.00
+Saldo inicial de caixa = IF ( NOT ISBLANK ( [Saldo final de caixa] ), [Saldo final de caixa] - [Variação do caixa] )
+
+Alerta de caixa =
+VAR vSaldo = [Saldo final de caixa]
+RETURN IF ( NOT ISBLANK ( vSaldo ), IF ( vSaldo < [Saldo mínimo desejado], "Abaixo do mínimo", "OK" ) )
+
+
+
+// ======================================================================
+// Pasta: 5 Clientes
+// ======================================================================
+
+// formato: 0.0%
+Participação na receita = DIVIDE ( [Receita bruta], CALCULATE ( [Receita bruta], REMOVEFILTERS ( dClientes ) ) )
+
+// Impostos e descontos repartidos pela participação na receita.
+// formato: \R$ #,##0.00
+Deduções rateadas = CALCULATE ( [Deduções], REMOVEFILTERS ( dClientes ) ) * [Participação na receita]
+
+// Custos variáveis lançados com o nome do cliente.
+// formato: \R$ #,##0.00
+Custo variável direto = CALCULATE ( [Custos variáveis], KEEPFILTERS ( NOT ISBLANK ( fLancamentos[Cliente] ) ) )
+
+// Custos variáveis sem cliente, repartidos pela participação na receita.
+// formato: \R$ #,##0.00
+Custo variável sem cliente rateado =
+CALCULATE ( [Custos variáveis], REMOVEFILTERS ( dClientes ), ISBLANK ( fLancamentos[Cliente] ) )
+    * [Participação na receita]
+
+// formato: \R$ #,##0.00
+Custo variável do cliente = [Custo variável direto] + [Custo variável sem cliente rateado]
+
+// formato: \R$ #,##0.00
+Margem do cliente = [Receita bruta] - [Deduções rateadas] - [Custo variável do cliente]
+
+// formato: 0.0%
+Margem do cliente % = DIVIDE ( [Margem do cliente], [Receita bruta] )
+
+
+
+// ======================================================================
+// Pasta: 7 Curva ABC
+// ======================================================================
+
+// Custos variáveis mais despesas fixas.
+// formato: \R$ #,##0.00
+Custo ABC = CALCULATE ( [Valor lançado], fLancamentos[Grupo] IN { "Custos variáveis", "Despesas fixas" } )
+
+// formato: 0.0%
+% do custo = DIVIDE ( [Custo ABC], CALCULATE ( [Custo ABC], REMOVEFILTERS ( dPlanoContas ) ) )
+
+// Soma das contas maiores que esta (empate: ordem do plano de contas).
+// formato: 0.0%
+% acumulado antes da conta =
+VAR vConta = SELECTEDVALUE ( dPlanoContas[Conta] )
+VAR vOrdem = SELECTEDVALUE ( dPlanoContas[Ordem] )
+VAR vValor = [Custo ABC]
+VAR vTotal = CALCULATE ( [Custo ABC], REMOVEFILTERS ( dPlanoContas ) )
+VAR vContas =
+    ADDCOLUMNS (
+        CALCULATETABLE (
+            SUMMARIZE ( dPlanoContas, dPlanoContas[Conta], dPlanoContas[Ordem] ),
+            REMOVEFILTERS ( dPlanoContas ),
+            dPlanoContas[Grupo] IN { "Custos variáveis", "Despesas fixas" }
+        ),
+        "@Valor",
+            VAR vEssa = dPlanoContas[Conta]
+            RETURN CALCULATE ( [Custo ABC], REMOVEFILTERS ( dPlanoContas ), dPlanoContas[Conta] = vEssa )
+    )
+VAR vAntes =
+    SUMX (
+        FILTER (
+            vContas,
+            [@Valor] > vValor
+                || ( [@Valor] = vValor && dPlanoContas[Ordem] < vOrdem )
+        ),
+        [@Valor]
+    )
+RETURN
+    IF (
+        NOT ISBLANK ( vConta ) && SELECTEDVALUE ( dPlanoContas[Grupo] ) IN { "Custos variáveis", "Despesas fixas" },
+        DIVIDE ( vAntes + 0, vTotal )
+    )
+
+// formato: 0.0%
+% acumulado = IF ( NOT ISBLANK ( [% acumulado antes da conta] ), [% acumulado antes da conta] + [% do custo] )
+
+// A até o limite A da Config, B até o limite B, o resto C.
+Classe ABC =
+VAR vAntes = [% acumulado antes da conta]
+RETURN
+    IF (
+        NOT ISBLANK ( vAntes ),
+        IF ( vAntes < MAX ( dConfig[LimiteA] ), "A", IF ( vAntes < MAX ( dConfig[LimiteB] ), "B", "C" ) )
+    )
+
+

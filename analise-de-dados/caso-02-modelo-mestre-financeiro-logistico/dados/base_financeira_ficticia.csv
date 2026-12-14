@@ -1,0 +1,161 @@
+id,competencia,data,cliente_id,cliente,natureza,categoria,valor
+F00001,2026-01,2026-01-15,C01,Cliente A – Distribuidor,Receita,Faturamento de frete,10584.63
+F00002,2026-01,2026-01-15,C01,Cliente A – Distribuidor,Custo operacional,Custo de atendimento,6040.94
+F00003,2026-01,2026-01-15,C02,Cliente B – Varejo,Receita,Faturamento de frete,18872.8
+F00004,2026-01,2026-01-15,C02,Cliente B – Varejo,Custo operacional,Custo de atendimento,13930.05
+F00005,2026-01,2026-01-15,C03,Cliente C – Farma,Receita,Faturamento de frete,19188.53
+F00006,2026-01,2026-01-15,C03,Cliente C – Farma,Custo operacional,Custo de atendimento,10557.53
+F00007,2026-01,2026-01-15,C04,Cliente D – Autopeças,Receita,Faturamento de frete,25279.34
+F00008,2026-01,2026-01-15,C04,Cliente D – Autopeças,Custo operacional,Custo de atendimento,18125.05
+F00009,2026-01,2026-01-15,C05,Cliente E – Indústria,Receita,Faturamento de frete,25486.56
+F00010,2026-01,2026-01-15,C05,Cliente E – Indústria,Custo operacional,Custo de atendimento,15460.1
+F00011,2026-01,2026-01-15,C06,Cliente F – Alimentos,Receita,Faturamento de frete,37159.41
+F00012,2026-01,2026-01-15,C06,Cliente F – Alimentos,Custo operacional,Custo de atendimento,30133.12
+F00013,2026-01,2026-01-20,ADM,Custos compartilhados,Despesa,Folha operacional,10037.34
+F00014,2026-01,2026-01-20,ADM,Custos compartilhados,Despesa,Frete terceiro,7117.9
+F00015,2026-01,2026-01-20,ADM,Custos compartilhados,Despesa,Combustível,5507.99
+F00016,2026-01,2026-01-20,ADM,Custos compartilhados,Despesa,Manutenção,2465.06
+F00017,2026-01,2026-01-20,ADM,Custos compartilhados,Despesa,Pedágio,2253.32
+F00018,2026-01,2026-01-20,ADM,Custos compartilhados,Despesa,Aluguel,1710.27
+F00019,2026-01,2026-01-20,ADM,Custos compartilhados,Despesa,Software,893.15
+F00020,2026-01,2026-01-20,ADM,Custos compartilhados,Despesa,Energia,630.65
+F00021,2026-02,2026-02-15,C01,Cliente A – Distribuidor,Receita,Faturamento de frete,13265.94
+F00022,2026-02,2026-02-15,C01,Cliente A – Distribuidor,Custo operacional,Custo de atendimento,7700.27
+F00023,2026-02,2026-02-15,C02,Cliente B – Varejo,Receita,Faturamento de frete,17379.58
+F00024,2026-02,2026-02-15,C02,Cliente B – Varejo,Custo operacional,Custo de atendimento,12903.22
+F00025,2026-02,2026-02-15,C03,Cliente C – Farma,Receita,Faturamento de frete,22321.7
+F00026,2026-02,2026-02-15,C03,Cliente C – Farma,Custo operacional,Custo de atendimento,11844.05
+F00027,2026-02,2026-02-15,C04,Cliente D – Autopeças,Receita,Faturamento de frete,26673.03
+F00028,2026-02,2026-02-15,C04,Cliente D – Autopeças,Custo operacional,Custo de atendimento,18226.89
+F00029,2026-02,2026-02-15,C05,Cliente E – Indústria,Receita,Faturamento de frete,34603.16
+F00030,2026-02,2026-02-15,C05,Cliente E – Indústria,Custo operacional,Custo de atendimento,22107.72
+F00031,2026-02,2026-02-15,C06,Cliente F – Alimentos,Receita,Faturamento de frete,34647.5
+F00032,2026-02,2026-02-15,C06,Cliente F – Alimentos,Custo operacional,Custo de atendimento,27159.01
+F00033,2026-02,2026-02-20,ADM,Custos compartilhados,Despesa,Folha operacional,11191.18
+F00034,2026-02,2026-02-20,ADM,Custos compartilhados,Despesa,Frete terceiro,7057.76
+F00035,2026-02,2026-02-20,ADM,Custos compartilhados,Despesa,Combustível,6514.44
+F00036,2026-02,2026-02-20,ADM,Custos compartilhados,Despesa,Manutenção,2535.27
+F00037,2026-02,2026-02-20,ADM,Custos compartilhados,Despesa,Pedágio,2348.89
+F00038,2026-02,2026-02-20,ADM,Custos compartilhados,Despesa,Aluguel,1918.0
+F00039,2026-02,2026-02-20,ADM,Custos compartilhados,Despesa,Software,839.61
+F00040,2026-02,2026-02-20,ADM,Custos compartilhados,Despesa,Energia,777.89
+F00041,2026-03,2026-03-15,C01,Cliente A – Distribuidor,Receita,Faturamento de frete,12176.71
+F00042,2026-03,2026-03-15,C01,Cliente A – Distribuidor,Custo operacional,Custo de atendimento,6888.73
+F00043,2026-03,2026-03-15,C02,Cliente B – Varejo,Receita,Faturamento de frete,20602.34
+F00044,2026-03,2026-03-15,C02,Cliente B – Varejo,Custo operacional,Custo de atendimento,15418.4
+F00045,2026-03,2026-03-15,C03,Cliente C – Farma,Receita,Faturamento de frete,20918.59
+F00046,2026-03,2026-03-15,C03,Cliente C – Farma,Custo operacional,Custo de atendimento,11080.04
+F00047,2026-03,2026-03-15,C04,Cliente D – Autopeças,Receita,Faturamento de frete,27977.01
+F00048,2026-03,2026-03-15,C04,Cliente D – Autopeças,Custo operacional,Custo de atendimento,19692.27
+F00049,2026-03,2026-03-15,C05,Cliente E – Indústria,Receita,Faturamento de frete,28014.54
+F00050,2026-03,2026-03-15,C05,Cliente E – Indústria,Custo operacional,Custo de atendimento,18308.74
+F00051,2026-03,2026-03-15,C06,Cliente F – Alimentos,Receita,Faturamento de frete,43721.3
+F00052,2026-03,2026-03-15,C06,Cliente F – Alimentos,Custo operacional,Custo de atendimento,34972.88
+F00053,2026-03,2026-03-20,ADM,Custos compartilhados,Despesa,Folha operacional,10266.21
+F00054,2026-03,2026-03-20,ADM,Custos compartilhados,Despesa,Frete terceiro,7924.82
+F00055,2026-03,2026-03-20,ADM,Custos compartilhados,Despesa,Combustível,6032.01
+F00056,2026-03,2026-03-20,ADM,Custos compartilhados,Despesa,Manutenção,2677.41
+F00057,2026-03,2026-03-20,ADM,Custos compartilhados,Despesa,Pedágio,2291.75
+F00058,2026-03,2026-03-20,ADM,Custos compartilhados,Despesa,Aluguel,2029.13
+F00059,2026-03,2026-03-20,ADM,Custos compartilhados,Despesa,Software,843.99
+F00060,2026-03,2026-03-20,ADM,Custos compartilhados,Despesa,Energia,793.35
+F00061,2026-04,2026-04-15,C01,Cliente A – Distribuidor,Receita,Faturamento de frete,10462.98
+F00062,2026-04,2026-04-15,C01,Cliente A – Distribuidor,Custo operacional,Custo de atendimento,6029.16
+F00063,2026-04,2026-04-15,C02,Cliente B – Varejo,Receita,Faturamento de frete,20514.2
+F00064,2026-04,2026-04-15,C02,Cliente B – Varejo,Custo operacional,Custo de atendimento,15196.3
+F00065,2026-04,2026-04-15,C03,Cliente C – Farma,Receita,Faturamento de frete,23456.13
+F00066,2026-04,2026-04-15,C03,Cliente C – Farma,Custo operacional,Custo de atendimento,12570.0
+F00067,2026-04,2026-04-15,C04,Cliente D – Autopeças,Receita,Faturamento de frete,26350.28
+F00068,2026-04,2026-04-15,C04,Cliente D – Autopeças,Custo operacional,Custo de atendimento,17849.37
+F00069,2026-04,2026-04-15,C05,Cliente E – Indústria,Receita,Faturamento de frete,38510.27
+F00070,2026-04,2026-04-15,C05,Cliente E – Indústria,Custo operacional,Custo de atendimento,24302.55
+F00071,2026-04,2026-04-15,C06,Cliente F – Alimentos,Receita,Faturamento de frete,45143.01
+F00072,2026-04,2026-04-15,C06,Cliente F – Alimentos,Custo operacional,Custo de atendimento,37672.14
+F00073,2026-04,2026-04-20,ADM,Custos compartilhados,Despesa,Folha operacional,9828.53
+F00074,2026-04,2026-04-20,ADM,Custos compartilhados,Despesa,Frete terceiro,8367.11
+F00075,2026-04,2026-04-20,ADM,Custos compartilhados,Despesa,Combustível,5594.79
+F00076,2026-04,2026-04-20,ADM,Custos compartilhados,Despesa,Manutenção,2619.5
+F00077,2026-04,2026-04-20,ADM,Custos compartilhados,Despesa,Pedágio,2162.75
+F00078,2026-04,2026-04-20,ADM,Custos compartilhados,Despesa,Aluguel,2047.92
+F00079,2026-04,2026-04-20,ADM,Custos compartilhados,Despesa,Software,866.47
+F00080,2026-04,2026-04-20,ADM,Custos compartilhados,Despesa,Energia,771.06
+F00081,2026-05,2026-05-15,C01,Cliente A – Distribuidor,Receita,Faturamento de frete,13587.84
+F00082,2026-05,2026-05-15,C01,Cliente A – Distribuidor,Custo operacional,Custo de atendimento,7816.81
+F00083,2026-05,2026-05-15,C02,Cliente B – Varejo,Receita,Faturamento de frete,20284.86
+F00084,2026-05,2026-05-15,C02,Cliente B – Varejo,Custo operacional,Custo de atendimento,15419.29
+F00085,2026-05,2026-05-15,C03,Cliente C – Farma,Receita,Faturamento de frete,23044.11
+F00086,2026-05,2026-05-15,C03,Cliente C – Farma,Custo operacional,Custo de atendimento,12835.76
+F00087,2026-05,2026-05-15,C04,Cliente D – Autopeças,Receita,Faturamento de frete,29588.08
+F00088,2026-05,2026-05-15,C04,Cliente D – Autopeças,Custo operacional,Custo de atendimento,20636.63
+F00089,2026-05,2026-05-15,C05,Cliente E – Indústria,Receita,Faturamento de frete,34809.25
+F00090,2026-05,2026-05-15,C05,Cliente E – Indústria,Custo operacional,Custo de atendimento,22482.85
+F00091,2026-05,2026-05-15,C06,Cliente F – Alimentos,Receita,Faturamento de frete,47234.69
+F00092,2026-05,2026-05-15,C06,Cliente F – Alimentos,Custo operacional,Custo de atendimento,39416.14
+F00093,2026-05,2026-05-20,ADM,Custos compartilhados,Despesa,Folha operacional,10102.1
+F00094,2026-05,2026-05-20,ADM,Custos compartilhados,Despesa,Frete terceiro,8353.93
+F00095,2026-05,2026-05-20,ADM,Custos compartilhados,Despesa,Combustível,5561.14
+F00096,2026-05,2026-05-20,ADM,Custos compartilhados,Despesa,Manutenção,2359.69
+F00097,2026-05,2026-05-20,ADM,Custos compartilhados,Despesa,Pedágio,1900.61
+F00098,2026-05,2026-05-20,ADM,Custos compartilhados,Despesa,Aluguel,1733.75
+F00099,2026-05,2026-05-20,ADM,Custos compartilhados,Despesa,Software,865.93
+F00100,2026-05,2026-05-20,ADM,Custos compartilhados,Despesa,Energia,662.81
+F00101,2026-06,2026-06-15,C01,Cliente A – Distribuidor,Receita,Faturamento de frete,12923.24
+F00102,2026-06,2026-06-15,C01,Cliente A – Distribuidor,Custo operacional,Custo de atendimento,7602.14
+F00103,2026-06,2026-06-15,C02,Cliente B – Varejo,Receita,Faturamento de frete,18534.02
+F00104,2026-06,2026-06-15,C02,Cliente B – Varejo,Custo operacional,Custo de atendimento,14057.05
+F00105,2026-06,2026-06-15,C03,Cliente C – Farma,Receita,Faturamento de frete,25062.61
+F00106,2026-06,2026-06-15,C03,Cliente C – Farma,Custo operacional,Custo de atendimento,13276.82
+F00107,2026-06,2026-06-15,C04,Cliente D – Autopeças,Receita,Faturamento de frete,31265.27
+F00108,2026-06,2026-06-15,C04,Cliente D – Autopeças,Custo operacional,Custo de atendimento,21294.59
+F00109,2026-06,2026-06-15,C05,Cliente E – Indústria,Receita,Faturamento de frete,37511.13
+F00110,2026-06,2026-06-15,C05,Cliente E – Indústria,Custo operacional,Custo de atendimento,23279.84
+F00111,2026-06,2026-06-15,C06,Cliente F – Alimentos,Receita,Faturamento de frete,50405.1
+F00112,2026-06,2026-06-15,C06,Cliente F – Alimentos,Custo operacional,Custo de atendimento,42077.87
+F00113,2026-06,2026-06-20,ADM,Custos compartilhados,Despesa,Folha operacional,9303.34
+F00114,2026-06,2026-06-20,ADM,Custos compartilhados,Despesa,Frete terceiro,7721.24
+F00115,2026-06,2026-06-20,ADM,Custos compartilhados,Despesa,Combustível,6464.09
+F00116,2026-06,2026-06-20,ADM,Custos compartilhados,Despesa,Manutenção,2736.07
+F00117,2026-06,2026-06-20,ADM,Custos compartilhados,Despesa,Pedágio,1940.53
+F00118,2026-06,2026-06-20,ADM,Custos compartilhados,Despesa,Aluguel,1917.54
+F00119,2026-06,2026-06-20,ADM,Custos compartilhados,Despesa,Software,952.19
+F00120,2026-06,2026-06-20,ADM,Custos compartilhados,Despesa,Energia,774.18
+F00121,2026-07,2026-07-15,C01,Cliente A – Distribuidor,Receita,Faturamento de frete,16221.21
+F00122,2026-07,2026-07-15,C01,Cliente A – Distribuidor,Custo operacional,Custo de atendimento,9704.06
+F00123,2026-07,2026-07-15,C02,Cliente B – Varejo,Receita,Faturamento de frete,18837.33
+F00124,2026-07,2026-07-15,C02,Cliente B – Varejo,Custo operacional,Custo de atendimento,14010.67
+F00125,2026-07,2026-07-15,C03,Cliente C – Farma,Receita,Faturamento de frete,27962.97
+F00126,2026-07,2026-07-15,C03,Cliente C – Farma,Custo operacional,Custo de atendimento,15573.1
+F00127,2026-07,2026-07-15,C04,Cliente D – Autopeças,Receita,Faturamento de frete,30191.2
+F00128,2026-07,2026-07-15,C04,Cliente D – Autopeças,Custo operacional,Custo de atendimento,21382.81
+F00129,2026-07,2026-07-15,C05,Cliente E – Indústria,Receita,Faturamento de frete,35436.2
+F00130,2026-07,2026-07-15,C05,Cliente E – Indústria,Custo operacional,Custo de atendimento,21873.68
+F00131,2026-07,2026-07-15,C06,Cliente F – Alimentos,Receita,Faturamento de frete,47887.79
+F00132,2026-07,2026-07-15,C06,Cliente F – Alimentos,Custo operacional,Custo de atendimento,39034.43
+F00133,2026-07,2026-07-20,ADM,Custos compartilhados,Despesa,Folha operacional,9554.25
+F00134,2026-07,2026-07-20,ADM,Custos compartilhados,Despesa,Frete terceiro,6803.46
+F00135,2026-07,2026-07-20,ADM,Custos compartilhados,Despesa,Combustível,6653.85
+F00136,2026-07,2026-07-20,ADM,Custos compartilhados,Despesa,Manutenção,2425.2
+F00137,2026-07,2026-07-20,ADM,Custos compartilhados,Despesa,Pedágio,1959.93
+F00138,2026-07,2026-07-20,ADM,Custos compartilhados,Despesa,Aluguel,1678.81
+F00139,2026-07,2026-07-20,ADM,Custos compartilhados,Despesa,Software,828.28
+F00140,2026-07,2026-07-20,ADM,Custos compartilhados,Despesa,Energia,788.62
+F00141,2026-08,2026-08-15,C01,Cliente A – Distribuidor,Receita,Faturamento de frete,14856.47
+F00142,2026-08,2026-08-15,C01,Cliente A – Distribuidor,Custo operacional,Custo de atendimento,8401.09
+F00143,2026-08,2026-08-15,C02,Cliente B – Varejo,Receita,Faturamento de frete,22480.48
+F00144,2026-08,2026-08-15,C02,Cliente B – Varejo,Custo operacional,Custo de atendimento,16098.97
+F00145,2026-08,2026-08-15,C03,Cliente C – Farma,Receita,Faturamento de frete,29481.05
+F00146,2026-08,2026-08-15,C03,Cliente C – Farma,Custo operacional,Custo de atendimento,16046.9
+F00147,2026-08,2026-08-15,C04,Cliente D – Autopeças,Receita,Faturamento de frete,28686.95
+F00148,2026-08,2026-08-15,C04,Cliente D – Autopeças,Custo operacional,Custo de atendimento,19423.83
+F00149,2026-08,2026-08-15,C05,Cliente E – Indústria,Receita,Faturamento de frete,38077.85
+F00150,2026-08,2026-08-15,C05,Cliente E – Indústria,Custo operacional,Custo de atendimento,23383.12
+F00151,2026-08,2026-08-15,C06,Cliente F – Alimentos,Receita,Faturamento de frete,53594.18
+F00152,2026-08,2026-08-15,C06,Cliente F – Alimentos,Custo operacional,Custo de atendimento,44936.52
+F00153,2026-08,2026-08-20,ADM,Custos compartilhados,Despesa,Folha operacional,10885.41
+F00154,2026-08,2026-08-20,ADM,Custos compartilhados,Despesa,Frete terceiro,8097.66
+F00155,2026-08,2026-08-20,ADM,Custos compartilhados,Despesa,Combustível,6092.4
+F00156,2026-08,2026-08-20,ADM,Custos compartilhados,Despesa,Manutenção,2756.8
+F00157,2026-08,2026-08-20,ADM,Custos compartilhados,Despesa,Pedágio,1986.83
+F00158,2026-08,2026-08-20,ADM,Custos compartilhados,Despesa,Aluguel,1961.77
+F00159,2026-08,2026-08-20,ADM,Custos compartilhados,Despesa,Software,980.48
+F00160,2026-08,2026-08-20,ADM,Custos compartilhados,Despesa,Energia,756.23

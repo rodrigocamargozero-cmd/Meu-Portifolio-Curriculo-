@@ -1,0 +1,951 @@
+cte_id,data_emissao,praca,canal,peso_kg,frete_bruto,custo_terceiro,icms,comissao,first_mile,estadias,seguro_gris,prazo_recebimento_dias
+CTE00755,2026-01-01,Interior Leste (representante),Representante,562.0,230.09,66.34,27.61,57.52,7.69,9.13,6.9,120
+CTE00033,2026-01-01,Capital (filial própria),Filial própria,334.3,214.18,57.92,25.7,0.0,9.23,8.41,6.43,120
+CTE00796,2026-01-02,Capital (filial própria),Filial própria,456.0,197.64,49.39,23.72,0.0,8.11,5.24,5.93,120
+CTE00863,2026-01-02,Oeste A (representante),Representante,595.4,343.3,312.0,41.2,68.66,13.07,14.13,10.3,120
+CTE00624,2026-01-02,Interior Norte (representante),Representante,251.6,225.79,50.36,27.09,56.45,10.54,6.9,6.77,120
+CTE00384,2026-01-03,Interior Norte (representante),Representante,69.0,233.52,55.09,28.02,58.38,8.69,8.58,7.01,120
+CTE00686,2026-01-04,Capital (filial própria),Filial própria,479.2,194.8,55.85,23.38,0.0,7.98,8.07,5.84,120
+CTE00462,2026-01-04,Capital (filial própria),Filial própria,562.8,196.29,50.81,23.55,0.0,6.14,4.75,5.89,120
+CTE00059,2026-01-05,Capital (filial própria),Filial própria,554.5,185.0,46.18,22.2,0.0,6.93,6.68,5.55,120
+CTE00913,2026-01-06,Fronteira (filial própria),Filial própria,62.2,347.34,276.29,41.68,0.0,12.6,16.17,10.42,120
+CTE00677,2026-01-06,Fronteira (filial própria),Filial própria,74.1,396.21,292.86,47.55,0.0,17.37,14.33,11.89,120
+CTE00737,2026-01-06,Capital (filial própria),Filial própria,240.4,224.89,56.79,26.99,0.0,7.28,10.48,6.75,120
+CTE00413,2026-01-06,Capital (filial própria),Filial própria,52.3,212.63,53.07,25.52,0.0,9.95,5.15,6.38,120
+CTE00330,2026-01-07,Capital (filial própria),Filial própria,309.3,226.46,65.26,27.18,0.0,11.06,6.12,6.79,120
+CTE00344,2026-01-07,Interior Leste (representante),Representante,423.0,271.07,73.98,32.53,67.77,8.21,8.22,8.13,120
+CTE00264,2026-01-08,Capital (filial própria),Filial própria,397.3,244.19,64.59,29.3,0.0,8.06,9.27,7.33,120
+CTE00704,2026-01-09,Oeste B (representante),Representante,8274.2,738.18,574.74,88.58,147.64,30.78,18.69,22.15,120
+CTE00719,2026-01-09,Interior Leste (representante),Representante,8761.5,545.45,133.24,65.45,136.36,16.62,21.58,16.36,120
+CTE00042,2026-01-09,Oeste B (representante),Representante,589.0,333.81,255.01,40.06,66.76,11.18,12.7,10.01,120
+CTE00902,2026-01-09,Capital (filial própria),Filial própria,311.8,205.8,54.15,24.7,0.0,6.33,6.32,6.17,120
+CTE00799,2026-01-10,Interior Leste (representante),Representante,155.8,217.64,62.88,26.12,54.41,10.73,6.54,6.53,120
+CTE00430,2026-01-10,Oeste A (representante),Representante,72.1,316.65,249.07,38.0,63.33,15.08,6.64,9.5,120
+CTE00092,2026-01-10,Interior Leste (representante),Representante,141.3,263.07,67.4,31.57,65.77,12.44,8.02,7.89,120
+CTE00312,2026-01-11,Interior Norte (representante),Representante,579.0,198.96,50.22,23.88,49.74,7.41,8.2,5.97,120
+CTE00250,2026-01-11,Interior Norte (representante),Representante,110.3,234.04,50.84,28.08,58.51,11.46,11.35,7.02,120
+CTE00514,2026-01-11,Capital (filial própria),Filial própria,361.9,245.97,68.65,29.52,0.0,9.04,6.56,7.38,120
+CTE00484,2026-01-12,Capital (filial própria),Filial própria,3060.3,362.85,105.53,43.54,0.0,16.17,15.83,10.89,120
+CTE00921,2026-01-12,Capital (filial própria),Filial própria,564.5,192.09,55.22,23.05,0.0,8.1,7.82,5.76,120
+CTE00448,2026-01-12,Interior Leste (representante),Representante,303.2,177.78,43.24,21.33,44.44,6.2,7.97,5.33,120
+CTE00400,2026-01-12,Interior Norte (representante),Representante,8106.5,547.48,132.14,65.7,136.87,22.9,21.22,16.42,120
+CTE00603,2026-01-12,Fronteira (filial própria),Filial própria,10.6,327.37,273.28,39.28,0.0,15.87,10.48,9.82,120
+CTE00039,2026-01-13,Capital (filial própria),Filial própria,73.9,191.85,52.22,23.02,0.0,8.18,4.86,5.76,120
+CTE00684,2026-01-13,Interior Norte (representante),Representante,107.0,215.85,54.29,25.9,53.96,7.81,9.82,6.48,120
+CTE00723,2026-01-13,Capital (filial própria),Filial própria,191.2,256.32,63.85,30.76,0.0,11.83,7.01,7.69,120
+CTE00725,2026-01-13,Capital (filial própria),Filial própria,200.2,255.53,74.17,30.66,0.0,10.35,5.21,7.67,120
+CTE00060,2026-01-13,Capital (filial própria),Filial própria,345.0,246.14,61.89,29.54,0.0,9.2,5.03,7.38,120
+CTE00941,2026-01-13,Capital (filial própria),Filial própria,8508.6,578.76,164.5,69.45,0.0,24.63,27.49,17.36,120
+CTE00434,2026-01-14,Oeste B (representante),Representante,65.6,323.12,279.74,38.77,64.62,14.58,9.36,9.69,120
+CTE00782,2026-01-14,Fronteira (filial própria),Filial própria,8975.6,745.84,573.17,89.5,0.0,29.84,24.92,22.38,120
+CTE00645,2026-01-14,Interior Leste (representante),Representante,86.2,206.77,60.66,24.81,51.69,7.31,4.44,6.2,120
+CTE00572,2026-01-15,Oeste B (representante),Representante,211.9,309.52,260.15,37.14,61.9,15.36,9.44,9.29,120
+CTE00550,2026-01-15,Interior Norte (representante),Representante,392.3,207.38,48.22,24.89,51.84,7.85,8.19,6.22,120
+CTE00158,2026-01-16,Interior Leste (representante),Representante,75.3,221.49,62.49,26.58,55.37,10.4,6.66,6.64,120
+CTE00537,2026-01-16,Interior Norte (representante),Representante,333.9,282.05,61.46,33.85,70.51,12.34,6.95,8.46,120
+CTE00790,2026-01-17,Interior Leste (representante),Representante,325.3,179.73,52.21,21.57,44.93,5.73,7.75,5.39,120
+CTE00698,2026-01-17,Interior Leste (representante),Representante,598.6,301.47,80.6,36.18,75.37,12.47,6.45,9.04,120
+CTE00701,2026-01-17,Capital (filial própria),Filial própria,5878.4,448.25,109.55,53.79,0.0,15.17,21.74,13.45,120
+CTE00032,2026-01-17,Sudoeste (representante),Representante,65.2,391.72,259.77,47.01,82.26,19.52,16.4,11.75,120
+CTE00543,2026-01-18,Oeste B (representante),Representante,584.7,381.96,327.8,45.84,76.39,15.98,17.63,11.46,120
+CTE00473,2026-01-19,Capital (filial própria),Filial própria,427.5,248.41,63.83,29.81,0.0,11.17,11.82,7.45,120
+CTE00164,2026-01-19,Capital (filial própria),Filial própria,421.9,187.86,55.63,22.54,0.0,7.19,7.84,5.64,120
+CTE00219,2026-01-19,Fronteira (filial própria),Filial própria,441.7,379.08,290.68,45.49,0.0,13.0,9.12,11.37,120
+CTE00463,2026-01-20,Sudoeste (representante),Representante,332.2,271.31,166.9,32.56,56.98,9.57,8.4,8.14,120
+CTE00050,2026-01-21,Capital (filial própria),Filial própria,257.8,237.53,69.38,28.5,0.0,11.75,10.91,7.13,120
+CTE00708,2026-01-21,Oeste A (representante),Representante,556.2,373.28,298.11,44.79,74.66,12.02,13.74,11.2,120
+CTE00762,2026-01-21,Capital (filial própria),Filial própria,203.2,195.81,53.39,23.5,0.0,7.58,3.94,5.87,120
+CTE00455,2026-01-21,Capital (filial própria),Filial própria,5983.7,442.1,124.44,53.05,0.0,14.38,14.98,13.26,120
+CTE00100,2026-01-22,Sudoeste (representante),Representante,6640.5,554.55,345.22,66.55,116.46,18.32,22.63,16.64,120
+CTE00111,2026-01-22,Interior Norte (representante),Representante,480.4,221.59,50.26,26.59,55.4,8.9,7.8,6.65,120
+CTE00911,2026-01-22,Oeste A (representante),Representante,593.0,362.53,314.62,43.5,72.51,12.2,11.56,10.88,120
+CTE00531,2026-01-23,Interior Leste (representante),Representante,179.2,195.38,51.97,23.45,48.84,7.39,9.68,5.86,120
+CTE00212,2026-01-24,Interior Norte (representante),Representante,270.7,221.08,56.83,26.53,55.27,7.82,10.09,6.63,120
+CTE00559,2026-01-24,Interior Norte (representante),Representante,4912.1,386.14,98.78,46.34,96.54,16.4,11.38,11.58,120
+CTE00636,2026-01-24,Capital (filial própria),Filial própria,452.3,250.44,67.19,30.05,0.0,12.34,10.6,7.51,120
+CTE00852,2026-01-24,Capital (filial própria),Filial própria,154.0,240.78,60.85,28.89,0.0,8.06,6.3,7.22,120
+CTE00710,2026-01-24,Interior Norte (representante),Representante,5458.6,397.17,100.01,47.66,99.29,17.74,8.89,11.92,120
+CTE00131,2026-01-25,Capital (filial própria),Filial própria,3152.8,429.7,107.21,51.56,0.0,15.91,17.86,12.89,120
+CTE00245,2026-01-25,Interior Leste (representante),Representante,284.6,269.54,74.74,32.34,67.39,11.01,12.5,8.09,120
+CTE00238,2026-01-25,Oeste A (representante),Representante,277.6,285.41,244.8,34.25,57.08,9.61,12.49,8.56,120
+CTE00364,2026-01-26,Capital (filial própria),Filial própria,3649.5,273.54,80.2,32.82,0.0,12.93,11.75,8.21,120
+CTE00801,2026-01-26,Interior Leste (representante),Representante,185.4,195.8,54.96,23.5,48.95,5.9,6.64,5.87,120
+CTE00591,2026-01-26,Fronteira (filial própria),Filial própria,165.8,312.67,229.49,37.52,0.0,11.32,7.86,9.38,120
+CTE00931,2026-01-26,Capital (filial própria),Filial própria,60.1,215.75,61.42,25.89,0.0,7.79,8.14,6.47,120
+CTE00231,2026-01-26,Capital (filial própria),Filial própria,141.0,248.26,63.48,29.79,0.0,10.49,11.09,7.45,120
+CTE00715,2026-01-27,Oeste A (representante),Representante,584.3,272.67,251.4,32.72,54.53,12.72,6.76,8.18,120
+CTE00699,2026-01-28,Interior Leste (representante),Representante,77.5,215.48,59.03,25.86,53.87,9.92,6.34,6.46,120
+CTE00522,2026-01-28,Capital (filial própria),Filial própria,4385.9,460.34,127.11,55.24,0.0,18.6,16.39,13.81,120
+CTE00128,2026-01-28,Capital (filial própria),Filial própria,428.9,177.79,44.37,21.33,0.0,5.43,3.76,5.33,120
+CTE00724,2026-01-28,Sudoeste (representante),Representante,9522.8,688.41,451.69,82.61,144.57,23.4,25.54,20.65,120
+CTE00858,2026-01-28,Oeste B (representante),Representante,405.4,330.54,275.61,39.66,66.11,10.34,14.09,9.92,120
+CTE00297,2026-01-28,Sudoeste (representante),Representante,443.7,343.42,219.26,41.21,72.12,11.57,15.93,10.3,120
+CTE00683,2026-01-28,Capital (filial própria),Filial própria,289.4,236.83,58.91,28.42,0.0,7.25,9.75,7.1,120
+CTE00456,2026-01-28,Capital (filial própria),Filial própria,37.9,211.74,58.62,25.41,0.0,9.82,6.07,6.35,120
+CTE00401,2026-01-28,Capital (filial própria),Filial própria,583.1,261.92,72.95,31.43,0.0,10.95,9.42,7.86,120
+CTE00930,2026-01-28,Interior Leste (representante),Representante,577.5,278.62,76.97,33.43,69.66,13.23,6.18,8.36,120
+CTE00606,2026-01-28,Oeste A (representante),Representante,471.5,285.31,259.06,34.24,57.06,9.19,14.14,8.56,120
+CTE00650,2026-01-28,Capital (filial própria),Filial própria,5057.7,426.61,117.51,51.19,0.0,15.54,13.53,12.8,120
+CTE00187,2026-01-28,Capital (filial própria),Filial própria,374.5,243.49,64.04,29.22,0.0,10.0,10.7,7.3,120
+CTE00800,2026-01-29,Interior Leste (representante),Representante,516.9,291.55,82.69,34.99,72.89,12.2,7.34,8.75,120
+CTE00780,2026-01-29,Oeste B (representante),Representante,122.0,292.48,217.57,35.1,58.5,12.76,6.46,8.77,120
+CTE00687,2026-01-29,Interior Norte (representante),Representante,144.7,164.25,41.75,19.71,41.06,7.95,5.6,4.93,120
+CTE00757,2026-01-29,Capital (filial própria),Filial própria,5761.0,440.36,114.09,52.84,0.0,21.78,14.37,13.21,120
+CTE00340,2026-01-29,Sudoeste (representante),Representante,180.1,300.87,192.79,36.1,63.18,9.28,12.76,9.03,120
+CTE00826,2026-01-29,Capital (filial própria),Filial própria,528.2,193.31,52.78,23.2,0.0,6.1,7.41,5.8,120
+CTE00123,2026-01-29,Capital (filial própria),Filial própria,85.6,228.93,57.85,27.47,0.0,11.0,6.02,6.87,120
+CTE00321,2026-01-29,Fronteira (filial própria),Filial própria,592.1,379.44,303.55,45.53,0.0,16.36,9.74,11.38,120
+CTE00544,2026-01-29,Sudoeste (representante),Representante,26.7,208.51,121.2,25.02,43.79,8.51,6.35,6.26,120
+CTE00246,2026-01-29,Oeste B (representante),Representante,9504.7,718.95,587.72,86.27,143.79,23.35,33.27,21.57,120
+CTE00596,2026-01-29,Capital (filial própria),Filial própria,208.6,236.64,66.22,28.4,0.0,7.75,11.81,7.1,120
+CTE00705,2026-01-29,Capital (filial própria),Filial própria,182.6,234.47,68.17,28.14,0.0,8.03,8.12,7.03,120
+CTE00652,2026-01-29,Fronteira (filial própria),Filial própria,6495.0,533.82,416.9,64.06,0.0,22.35,23.37,16.01,120
+CTE00334,2026-01-29,Oeste B (representante),Representante,112.5,314.85,273.85,37.78,62.97,13.92,10.13,9.45,120
+CTE00722,2026-01-29,Interior Norte (representante),Representante,92.9,288.9,69.43,34.67,72.22,13.77,8.97,8.67,120
+CTE00320,2026-01-30,Sudoeste (representante),Representante,366.4,316.78,217.41,38.01,66.52,15.23,8.0,9.5,120
+CTE00017,2026-01-30,Interior Norte (representante),Representante,252.2,229.63,51.67,27.56,57.41,7.18,9.14,6.89,120
+CTE00409,2026-01-30,Capital (filial própria),Filial própria,343.5,258.56,75.33,31.03,0.0,8.19,5.42,7.76,120
+CTE00289,2026-01-30,Interior Norte (representante),Representante,4844.1,462.2,105.96,55.46,115.55,22.46,14.84,13.87,120
+CTE00062,2026-01-30,Interior Norte (representante),Representante,98.0,256.43,60.62,30.77,64.11,9.87,12.74,7.69,120
+CTE00689,2026-01-30,Oeste A (representante),Representante,6157.6,560.47,483.78,67.26,112.09,20.24,26.47,16.81,120
+CTE00659,2026-01-30,Interior Leste (representante),Representante,412.0,212.35,62.43,25.48,53.09,7.85,9.27,6.37,120
+CTE00734,2026-01-30,Capital (filial própria),Filial própria,436.3,250.4,65.27,30.05,0.0,9.38,9.3,7.51,120
+CTE00570,2026-01-30,Interior Norte (representante),Representante,5370.1,481.97,108.82,57.84,120.49,16.41,11.27,14.46,120
+CTE00771,2026-01-30,Capital (filial própria),Filial própria,7300.0,551.47,142.58,66.18,0.0,22.1,23.88,16.54,120
+CTE00566,2026-01-30,Interior Leste (representante),Representante,8138.1,568.48,140.27,68.22,142.12,22.96,23.62,17.05,120
+CTE00023,2026-01-30,Sudoeste (representante),Representante,6340.6,544.28,316.71,65.31,114.3,22.08,15.77,16.33,120
+CTE00286,2026-01-31,Interior Norte (representante),Representante,4189.8,370.96,89.26,44.52,92.74,18.4,12.68,11.13,120
+CTE00856,2026-01-31,Interior Norte (representante),Representante,100.3,238.6,59.2,28.63,59.65,11.16,8.75,7.16,120
+CTE00277,2026-01-31,Capital (filial própria),Filial própria,329.6,192.31,52.44,23.08,0.0,8.15,8.94,5.77,120
+CTE00879,2026-01-31,Interior Leste (representante),Representante,428.7,298.53,74.69,35.82,74.63,14.61,11.23,8.96,120
+CTE00499,2026-01-31,Capital (filial própria),Filial própria,466.6,246.82,62.35,29.62,0.0,10.41,5.16,7.4,120
+CTE00291,2026-01-31,Oeste B (representante),Representante,189.0,414.46,317.93,49.74,82.89,17.84,15.12,12.43,120
+CTE00901,2026-01-31,Interior Norte (representante),Representante,9987.6,631.2,162.62,75.74,157.8,27.04,30.92,18.94,120
+CTE00608,2026-01-31,Capital (filial própria),Filial própria,542.4,209.57,53.08,25.15,0.0,8.47,8.01,6.29,120
+CTE00735,2026-01-31,Capital (filial própria),Filial própria,6646.8,513.68,127.88,61.64,0.0,21.1,12.92,15.41,120
+CTE00691,2026-01-31,Capital (filial própria),Filial própria,534.4,299.73,83.07,35.97,0.0,9.21,6.57,8.99,120
+CTE00278,2026-02-01,Interior Norte (representante),Representante,86.0,223.61,54.2,26.83,55.9,10.42,10.89,6.71,120
+CTE00915,2026-02-01,Sudoeste (representante),Representante,44.5,310.28,208.49,37.23,65.16,11.43,6.97,9.31,120
+CTE00756,2026-02-01,Capital (filial própria),Filial própria,12.4,311.42,88.32,37.37,0.0,11.75,13.97,9.34,120
+CTE00107,2026-02-01,Interior Norte (representante),Representante,102.6,201.01,44.47,24.12,50.25,9.0,8.73,6.03,120
+CTE00589,2026-02-01,Capital (filial própria),Filial própria,14.2,258.28,74.31,30.99,0.0,9.89,6.42,7.75,120
+CTE00727,2026-02-02,Capital (filial própria),Filial própria,493.9,197.52,49.79,23.7,0.0,8.59,8.95,5.93,120
+CTE00126,2026-02-02,Interior Norte (representante),Representante,493.5,217.86,53.04,26.14,54.46,10.5,7.1,6.54,120
+CTE00503,2026-02-02,Fronteira (filial própria),Filial própria,32.8,385.67,334.3,46.28,0.0,17.74,9.07,11.57,120
+CTE00360,2026-02-02,Interior Leste (representante),Representante,66.3,213.97,61.73,25.68,53.49,10.09,10.27,6.42,120
+CTE00586,2026-02-02,Interior Leste (representante),Representante,341.5,299.87,88.28,35.98,74.97,9.37,9.57,9.0,120
+CTE00776,2026-02-02,Oeste B (representante),Representante,6506.9,626.32,539.04,75.16,125.26,29.13,18.36,18.79,120
+CTE00680,2026-02-03,Capital (filial própria),Filial própria,295.8,184.09,45.37,22.09,0.0,9.1,6.06,5.52,120
+CTE00475,2026-02-03,Capital (filial própria),Filial própria,366.5,215.59,61.14,25.87,0.0,9.48,9.72,6.47,120
+CTE00924,2026-02-03,Interior Norte (representante),Representante,492.5,120.0,30.29,14.4,30.0,5.3,3.14,3.6,120
+CTE00740,2026-02-03,Interior Norte (representante),Representante,182.6,162.85,39.63,19.54,40.71,5.27,3.72,4.89,120
+CTE00346,2026-02-03,Oeste A (representante),Representante,239.0,336.3,262.72,40.36,67.26,16.14,11.47,10.09,120
+CTE00385,2026-02-03,Capital (filial própria),Filial própria,106.9,251.32,69.88,30.16,0.0,7.55,7.81,7.54,120
+CTE00005,2026-02-03,Capital (filial própria),Filial própria,457.2,252.17,74.44,30.26,0.0,8.15,11.46,7.57,120
+CTE00054,2026-02-04,Interior Leste (representante),Representante,9791.4,695.0,196.66,83.4,173.75,32.68,27.18,20.85,120
+CTE00335,2026-02-04,Capital (filial própria),Filial própria,44.0,193.13,48.15,23.18,0.0,6.41,6.36,5.79,120
+CTE00426,2026-02-05,Oeste A (representante),Representante,9902.2,707.23,549.79,84.87,141.45,29.54,29.11,21.22,120
+CTE00950,2026-02-05,Capital (filial própria),Filial própria,5635.3,490.07,126.99,58.81,0.0,16.24,13.66,14.7,120
+CTE00001,2026-02-06,Oeste A (representante),Representante,234.3,315.77,261.17,37.89,63.15,12.69,11.85,9.47,120
+CTE00229,2026-02-06,Interior Leste (representante),Representante,3628.1,368.49,103.51,44.22,92.12,17.26,17.42,11.05,120
+CTE00643,2026-02-06,Capital (filial própria),Filial própria,515.0,206.95,59.07,24.83,0.0,10.24,6.21,6.21,120
+CTE00594,2026-02-06,Interior Leste (representante),Representante,9463.1,653.62,179.91,78.43,163.4,31.65,16.21,19.61,120
+CTE00936,2026-02-06,Capital (filial própria),Filial própria,557.4,245.69,62.33,29.48,0.0,9.18,11.79,7.37,120
+CTE00288,2026-02-07,Capital (filial própria),Filial própria,43.5,225.89,59.25,27.11,0.0,7.01,7.27,6.78,120
+CTE00666,2026-02-07,Interior Leste (representante),Representante,5772.5,458.26,118.05,54.99,114.56,17.55,17.33,13.75,120
+CTE00861,2026-02-07,Interior Leste (representante),Representante,7569.5,575.53,152.02,69.06,143.88,19.65,21.23,17.27,120
+CTE00574,2026-02-08,Oeste A (representante),Representante,247.5,284.57,252.12,34.15,56.91,11.91,13.99,8.54,120
+CTE00083,2026-02-08,Oeste A (representante),Representante,342.2,310.55,254.86,37.27,62.11,11.96,15.45,9.32,120
+CTE00498,2026-02-08,Interior Leste (representante),Representante,357.9,234.87,66.2,28.18,58.72,10.33,9.55,7.05,120
+CTE00316,2026-02-08,Capital (filial própria),Filial própria,417.5,225.83,61.65,27.1,0.0,7.91,5.33,6.77,120
+CTE00824,2026-02-08,Interior Leste (representante),Representante,214.1,190.45,55.64,22.85,47.61,9.42,6.46,5.71,120
+CTE00192,2026-02-08,Capital (filial própria),Filial própria,555.3,174.06,42.96,20.89,0.0,7.23,8.54,5.22,120
+CTE00548,2026-02-08,Capital (filial própria),Filial própria,75.0,228.85,67.0,27.46,0.0,9.48,8.77,6.87,120
+CTE00819,2026-02-09,Interior Leste (representante),Representante,3085.0,367.83,100.79,44.14,91.96,11.85,16.01,11.03,120
+CTE00433,2026-02-10,Interior Leste (representante),Representante,172.6,151.53,44.7,18.18,37.88,6.19,7.08,4.55,120
+CTE00290,2026-02-10,Capital (filial própria),Filial própria,9507.2,652.56,176.3,78.31,0.0,25.16,25.74,19.58,120
+CTE00567,2026-02-11,Oeste A (representante),Representante,8792.1,659.31,592.34,79.12,131.86,28.02,17.9,19.78,120
+CTE00127,2026-02-11,Capital (filial própria),Filial própria,395.8,224.83,65.31,26.98,0.0,7.29,5.36,6.74,120
+CTE00600,2026-02-12,Interior Leste (representante),Representante,6490.2,511.2,147.11,61.34,127.8,22.04,10.78,15.34,120
+CTE00703,2026-02-12,Capital (filial própria),Filial própria,6197.2,458.0,119.96,54.96,0.0,14.48,15.71,13.74,120
+CTE00615,2026-02-12,Capital (filial própria),Filial própria,453.3,253.08,67.43,30.37,0.0,12.37,8.76,7.59,120
+CTE00729,2026-02-12,Interior Norte (representante),Representante,449.7,142.31,36.11,17.08,35.58,6.82,4.31,4.27,120
+CTE00296,2026-02-12,Fronteira (filial própria),Filial própria,8711.3,687.49,513.06,82.5,0.0,23.29,20.03,20.62,120
+CTE00489,2026-02-13,Interior Norte (representante),Representante,182.5,137.04,35.63,16.44,34.26,5.2,5.52,4.11,120
+CTE00105,2026-02-14,Oeste A (representante),Representante,315.5,323.53,298.26,38.82,64.71,15.03,8.86,9.71,120
+CTE00034,2026-02-14,Capital (filial própria),Filial própria,204.2,156.32,45.93,18.76,0.0,7.61,3.45,4.69,120
+CTE00948,2026-02-15,Oeste B (representante),Representante,3449.5,406.72,313.83,48.81,81.34,14.32,9.15,12.2,120
+CTE00816,2026-02-16,Fronteira (filial própria),Filial própria,4584.8,507.15,411.35,60.86,0.0,15.44,20.33,15.21,120
+CTE00702,2026-02-16,Capital (filial própria),Filial própria,7671.8,552.44,134.25,66.29,0.0,23.64,27.49,16.57,120
+CTE00822,2026-02-16,Interior Leste (representante),Representante,370.4,233.76,57.65,28.05,58.44,7.44,9.32,7.01,120
+CTE00049,2026-02-17,Interior Leste (representante),Representante,377.6,264.77,75.59,31.77,66.19,12.77,8.56,7.94,120
+CTE00926,2026-02-17,Capital (filial própria),Filial própria,299.9,208.42,55.31,25.01,0.0,6.86,8.08,6.25,120
+CTE00280,2026-02-17,Oeste B (representante),Representante,9788.4,744.68,542.78,89.36,148.94,27.73,19.52,22.34,120
+CTE00744,2026-02-18,Capital (filial própria),Filial própria,61.2,191.68,53.55,23.0,0.0,7.3,7.73,5.75,120
+CTE00910,2026-02-18,Capital (filial própria),Filial própria,4160.3,403.71,117.55,48.45,0.0,14.19,19.03,12.11,120
+CTE00767,2026-02-18,Capital (filial própria),Filial própria,225.6,239.53,70.77,28.74,0.0,9.81,7.66,7.19,120
+CTE00176,2026-02-19,Capital (filial própria),Filial própria,93.4,207.52,53.08,24.9,0.0,9.07,5.63,6.23,120
+CTE00341,2026-02-20,Capital (filial própria),Filial própria,125.1,197.76,54.7,23.73,0.0,8.45,6.39,5.93,120
+CTE00851,2026-02-20,Capital (filial própria),Filial própria,531.2,228.6,60.75,27.43,0.0,6.95,7.98,6.86,120
+CTE00599,2026-02-20,Sudoeste (representante),Representante,203.6,287.48,173.55,34.5,60.37,14.08,12.42,8.62,120
+CTE00451,2026-02-21,Capital (filial própria),Filial própria,566.1,185.45,53.08,22.25,0.0,6.34,5.58,5.56,120
+CTE00279,2026-02-22,Oeste B (representante),Representante,416.4,293.78,239.85,35.25,58.76,11.8,8.11,8.81,120
+CTE00923,2026-02-22,Interior Leste (representante),Representante,411.6,187.95,46.31,22.55,46.99,8.64,7.32,5.64,120
+CTE00618,2026-02-23,Capital (filial própria),Filial própria,4586.9,493.69,128.65,59.24,0.0,15.53,13.51,14.81,120
+CTE00236,2026-02-23,Oeste A (representante),Representante,196.6,308.63,254.34,37.04,61.73,12.12,9.07,9.26,120
+CTE00304,2026-02-24,Interior Norte (representante),Representante,83.0,272.49,59.53,32.7,68.12,9.1,5.65,8.17,120
+CTE00648,2026-02-24,Interior Norte (representante),Representante,4210.5,411.97,105.15,49.44,102.99,18.52,17.82,12.36,120
+CTE00471,2026-02-25,Interior Norte (representante),Representante,17.4,303.41,72.52,36.41,75.85,10.31,6.88,9.1,120
+CTE00211,2026-02-25,Interior Leste (representante),Representante,6634.2,542.57,132.05,65.11,135.64,25.79,25.26,16.28,120
+CTE00053,2026-02-25,Oeste A (representante),Representante,8341.1,724.14,645.46,86.9,144.83,28.27,14.6,21.72,120
+CTE00654,2026-02-25,Capital (filial própria),Filial própria,390.5,249.3,66.33,29.92,0.0,9.99,11.79,7.48,120
+CTE00551,2026-02-25,Interior Norte (representante),Representante,50.6,245.39,62.02,29.45,61.35,8.61,5.6,7.36,120
+CTE00414,2026-02-25,Fronteira (filial própria),Filial própria,4264.9,561.32,458.96,67.36,0.0,21.98,17.38,16.84,120
+CTE00421,2026-02-25,Interior Leste (representante),Representante,3228.1,359.81,92.43,43.18,89.95,13.62,16.63,10.79,120
+CTE00301,2026-02-25,Oeste A (representante),Representante,3830.7,543.3,436.82,65.2,108.66,19.52,22.63,16.3,120
+CTE00781,2026-02-25,Capital (filial própria),Filial própria,72.8,178.28,52.27,21.39,0.0,7.79,5.06,5.35,120
+CTE00188,2026-02-25,Capital (filial própria),Filial própria,12.9,240.08,62.47,28.81,0.0,10.37,11.89,7.2,120
+CTE00676,2026-02-25,Capital (filial própria),Filial própria,265.1,160.57,43.62,19.27,0.0,5.2,4.22,4.82,120
+CTE00090,2026-02-26,Interior Norte (representante),Representante,4054.2,382.01,94.16,45.84,95.5,14.81,17.83,11.46,120
+CTE00492,2026-02-26,Interior Leste (representante),Representante,8292.5,646.15,187.55,77.54,161.54,26.86,19.16,19.38,120
+CTE00411,2026-02-26,Interior Leste (representante),Representante,56.8,234.22,64.61,28.11,58.56,7.82,10.88,7.03,120
+CTE00688,2026-02-26,Sudoeste (representante),Representante,359.4,291.03,172.9,34.92,61.12,13.8,13.27,8.73,120
+CTE00220,2026-02-26,Capital (filial própria),Filial própria,4681.7,438.53,121.13,52.62,0.0,19.32,14.15,13.16,120
+CTE00845,2026-02-26,Capital (filial própria),Filial própria,453.7,252.71,61.55,30.33,0.0,9.01,9.64,7.58,120
+CTE00464,2026-02-26,Capital (filial própria),Filial própria,373.8,247.02,63.51,29.64,0.0,12.3,9.44,7.41,120
+CTE00867,2026-02-26,Oeste B (representante),Representante,440.9,366.68,298.06,44.0,73.34,12.17,13.3,11.0,120
+CTE00355,2026-02-27,Interior Norte (representante),Representante,557.7,230.5,59.46,27.66,57.62,10.46,10.21,6.92,120
+CTE00379,2026-02-27,Capital (filial própria),Filial própria,9022.4,622.27,166.51,74.67,0.0,29.12,12.49,18.67,120
+CTE00785,2026-02-27,Sudoeste (representante),Representante,357.5,206.79,143.8,24.81,43.43,6.57,8.87,6.2,120
+CTE00787,2026-02-27,Oeste A (representante),Representante,495.1,304.27,270.16,36.51,60.85,14.87,12.49,9.13,120
+CTE00753,2026-02-27,Capital (filial própria),Filial própria,305.7,249.1,67.51,29.89,0.0,8.01,7.81,7.47,120
+CTE00467,2026-02-27,Interior Leste (representante),Representante,445.1,206.0,55.72,24.72,51.5,6.5,5.76,6.18,120
+CTE00058,2026-02-27,Interior Norte (representante),Representante,44.0,192.8,41.74,23.14,48.2,8.38,6.13,5.78,120
+CTE00657,2026-02-27,Oeste B (representante),Representante,303.0,359.48,306.56,43.14,71.9,13.67,11.08,10.78,120
+CTE00818,2026-02-27,Interior Norte (representante),Representante,9936.1,691.87,163.18,83.02,172.97,30.17,31.76,20.76,120
+CTE00019,2026-02-28,Oeste B (representante),Representante,559.1,369.61,315.95,44.35,73.92,13.43,12.13,11.09,120
+CTE00472,2026-02-28,Interior Norte (representante),Representante,266.1,219.22,48.01,26.31,54.8,7.36,8.21,6.58,120
+CTE00303,2026-02-28,Interior Norte (representante),Representante,9263.1,620.72,146.49,74.49,155.18,19.49,24.23,18.62,120
+CTE00021,2026-02-28,Oeste A (representante),Representante,6458.4,577.64,490.5,69.32,115.53,26.8,20.85,17.33,120
+CTE00443,2026-02-28,Interior Leste (representante),Representante,8095.2,559.29,138.89,67.11,139.82,19.32,26.43,16.78,120
+CTE00041,2026-02-28,Interior Norte (representante),Representante,96.5,243.05,60.84,29.17,60.76,12.11,11.69,7.29,120
+CTE00010,2026-02-28,Interior Norte (representante),Representante,280.2,258.41,64.31,31.01,64.6,9.68,10.11,7.75,120
+CTE00392,2026-02-28,Capital (filial própria),Filial própria,342.1,215.13,59.55,25.82,0.0,7.59,6.82,6.45,120
+CTE00716,2026-02-28,Capital (filial própria),Filial própria,489.2,228.26,58.55,27.39,0.0,9.18,7.25,6.85,120
+CTE00891,2026-02-28,Capital (filial própria),Filial própria,8851.0,634.39,175.23,76.13,0.0,26.87,25.45,19.03,120
+CTE00086,2026-03-01,Capital (filial própria),Filial própria,288.4,260.34,64.88,31.24,0.0,8.05,10.33,7.81,120
+CTE00794,2026-03-01,Capital (filial própria),Filial própria,114.1,248.92,72.08,29.87,0.0,12.28,12.21,7.47,120
+CTE00812,2026-03-01,Capital (filial própria),Filial própria,4730.8,468.26,133.79,56.19,0.0,16.93,21.23,14.05,120
+CTE00110,2026-03-01,Fronteira (filial própria),Filial própria,549.3,351.17,305.15,42.14,0.0,13.63,15.72,10.54,120
+CTE00173,2026-03-02,Capital (filial própria),Filial própria,289.8,229.09,58.61,27.49,0.0,8.5,10.0,6.87,120
+CTE00791,2026-03-02,Capital (filial própria),Filial própria,9640.5,679.5,170.55,81.54,0.0,24.19,31.7,20.38,120
+CTE00063,2026-03-02,Interior Norte (representante),Representante,324.7,185.56,42.53,22.27,46.39,7.08,4.03,5.57,120
+CTE00408,2026-03-02,Oeste B (representante),Representante,192.2,299.22,240.84,35.91,59.84,11.92,14.75,8.98,120
+CTE00260,2026-03-03,Interior Leste (representante),Representante,563.2,252.13,71.66,30.26,63.03,10.89,10.3,7.56,120
+CTE00248,2026-03-03,Interior Norte (representante),Representante,240.3,271.59,62.86,32.59,67.9,12.37,13.23,8.15,120
+CTE00649,2026-03-05,Interior Leste (representante),Representante,241.3,241.82,70.88,29.02,60.46,11.73,10.51,7.25,120
+CTE00605,2026-03-05,Sudoeste (representante),Representante,4940.4,477.43,289.54,57.29,100.26,22.86,20.34,14.32,120
+CTE00916,2026-03-05,Sudoeste (representante),Representante,476.1,270.3,165.76,32.44,56.76,10.84,6.71,8.11,120
+CTE00766,2026-03-05,Capital (filial própria),Filial própria,419.8,263.02,68.03,31.56,0.0,10.73,9.81,7.89,120
+CTE00638,2026-03-06,Interior Leste (representante),Representante,450.2,229.67,67.72,27.56,57.42,7.78,11.43,6.89,120
+CTE00370,2026-03-06,Fronteira (filial própria),Filial própria,205.1,341.34,257.62,40.96,0.0,16.74,8.44,10.24,120
+CTE00351,2026-03-07,Interior Leste (representante),Representante,6737.3,495.44,128.41,59.45,123.86,18.81,18.98,14.86,120
+CTE00410,2026-03-07,Sudoeste (representante),Representante,9286.8,654.71,425.09,78.57,137.49,30.6,20.69,19.64,120
+CTE00747,2026-03-07,Capital (filial própria),Filial própria,8105.9,587.05,152.36,70.45,0.0,26.1,20.91,17.61,120
+CTE00226,2026-03-07,Fronteira (filial própria),Filial própria,545.0,356.25,278.04,42.75,0.0,16.33,13.0,10.69,120
+CTE00809,2026-03-08,Interior Norte (representante),Representante,528.9,244.93,58.66,29.39,61.23,11.94,6.66,7.35,120
+CTE00002,2026-03-08,Interior Norte (representante),Representante,3152.1,318.97,84.17,38.28,79.74,14.05,9.84,9.57,120
+CTE00368,2026-03-08,Interior Leste (representante),Representante,6553.7,556.63,149.79,66.8,139.16,22.03,23.21,16.7,120
+CTE00869,2026-03-09,Capital (filial própria),Filial própria,561.5,271.11,72.24,32.53,0.0,11.15,7.43,8.13,120
+CTE00300,2026-03-10,Interior Leste (representante),Representante,118.4,250.21,70.49,30.03,62.55,10.97,8.69,7.51,120
+CTE00665,2026-03-10,Capital (filial própria),Filial própria,552.2,233.35,68.81,28.0,0.0,10.21,7.29,7.0,120
+CTE00848,2026-03-10,Interior Leste (representante),Representante,38.0,244.87,69.67,29.38,61.22,9.55,8.13,7.35,120
+CTE00476,2026-03-11,Capital (filial própria),Filial própria,509.7,207.63,60.27,24.92,0.0,6.34,9.93,6.23,120
+CTE00802,2026-03-11,Capital (filial própria),Filial própria,6729.2,520.26,137.23,62.43,0.0,15.87,16.94,15.61,120
+CTE00265,2026-03-11,Fronteira (filial própria),Filial própria,9155.9,730.86,548.02,87.7,0.0,27.53,31.69,21.93,120
+CTE00616,2026-03-11,Interior Leste (representante),Representante,477.9,261.64,69.39,31.4,65.41,8.73,6.38,7.85,120
+CTE00949,2026-03-12,Oeste B (representante),Representante,8372.6,678.82,587.19,81.46,135.76,28.81,30.19,20.36,120
+CTE00678,2026-03-12,Interior Norte (representante),Representante,9012.8,621.27,153.46,74.55,155.32,26.93,29.2,18.64,120
+CTE00380,2026-03-13,Interior Leste (representante),Representante,7538.8,526.03,136.4,63.12,131.51,21.97,20.28,15.78,120
+CTE00045,2026-03-13,Oeste B (representante),Representante,592.2,292.17,229.59,35.06,58.43,11.5,8.85,8.77,120
+CTE00807,2026-03-13,Interior Leste (representante),Representante,9247.4,563.98,154.37,67.68,141.0,21.66,26.28,16.92,120
+CTE00481,2026-03-14,Interior Norte (representante),Representante,567.0,193.78,47.91,23.25,48.44,6.96,8.86,5.81,120
+CTE00204,2026-03-14,Capital (filial própria),Filial própria,9558.4,631.27,158.87,75.75,0.0,27.69,17.4,18.94,120
+CTE00333,2026-03-14,Interior Leste (representante),Representante,300.0,224.93,63.81,26.99,56.23,9.86,8.69,6.75,120
+CTE00388,2026-03-15,Sudoeste (representante),Representante,178.1,307.41,206.43,36.89,64.56,13.59,9.09,9.22,120
+CTE00027,2026-03-16,Interior Norte (representante),Representante,172.0,197.18,46.46,23.66,49.3,9.04,5.26,5.92,120
+CTE00805,2026-03-17,Capital (filial própria),Filial própria,197.4,216.3,60.93,25.96,0.0,9.79,7.43,6.49,120
+CTE00302,2026-03-17,Capital (filial própria),Filial própria,9559.4,650.81,178.58,78.1,0.0,26.78,31.32,19.52,120
+CTE00468,2026-03-17,Sudoeste (representante),Representante,70.1,328.13,197.46,39.38,68.91,13.32,10.59,9.84,120
+CTE00406,2026-03-17,Oeste B (representante),Representante,5272.5,525.41,451.11,63.05,105.08,24.86,22.31,15.76,120
+CTE00945,2026-03-17,Interior Norte (representante),Representante,341.8,226.6,57.65,27.19,56.65,11.11,5.12,6.8,120
+CTE00389,2026-03-17,Capital (filial própria),Filial própria,219.6,230.52,57.56,27.66,0.0,8.44,10.92,6.92,120
+CTE00459,2026-03-18,Oeste A (representante),Representante,363.8,342.65,291.0,41.12,68.53,13.45,10.56,10.28,120
+CTE00179,2026-03-18,Fronteira (filial própria),Filial própria,365.4,288.9,221.88,34.67,0.0,14.13,9.18,8.67,120
+CTE00637,2026-03-19,Interior Leste (representante),Representante,409.1,256.57,62.78,30.79,64.14,12.49,12.69,7.7,120
+CTE00792,2026-03-19,Interior Norte (representante),Representante,5669.2,435.47,94.45,52.26,108.87,20.4,9.81,13.06,120
+CTE00051,2026-03-20,Capital (filial própria),Filial própria,9663.5,672.27,184.91,80.67,0.0,33.57,23.7,20.17,120
+CTE00089,2026-03-20,Capital (filial própria),Filial própria,154.3,190.79,50.92,22.89,0.0,8.66,7.23,5.72,120
+CTE00836,2026-03-21,Interior Norte (representante),Representante,65.8,216.83,49.2,26.02,54.21,8.69,7.99,6.5,120
+CTE00272,2026-03-22,Capital (filial própria),Filial própria,4801.6,397.64,105.68,47.72,0.0,16.89,9.74,11.93,120
+CTE00224,2026-03-22,Sudoeste (representante),Representante,436.9,344.45,205.75,41.33,72.33,13.66,9.08,10.33,120
+CTE00681,2026-03-23,Capital (filial própria),Filial própria,38.7,178.62,50.01,21.43,0.0,8.55,8.85,5.36,120
+CTE00207,2026-03-23,Capital (filial própria),Filial própria,7995.1,589.39,163.37,70.73,0.0,20.76,22.68,17.68,120
+CTE00177,2026-03-23,Interior Norte (representante),Representante,167.5,186.9,48.07,22.43,46.72,8.53,5.25,5.61,120
+CTE00151,2026-03-24,Oeste B (representante),Representante,9913.5,828.22,696.73,99.39,165.64,37.49,22.11,24.85,120
+CTE00866,2026-03-24,Fronteira (filial própria),Filial própria,501.1,332.46,248.33,39.9,0.0,13.48,9.47,9.97,120
+CTE00788,2026-03-25,Capital (filial própria),Filial própria,7699.8,500.77,125.91,60.09,0.0,23.6,22.28,15.02,120
+CTE00718,2026-03-26,Capital (filial própria),Filial própria,9026.2,617.85,160.36,74.14,0.0,20.28,29.67,18.54,120
+CTE00477,2026-03-26,Interior Norte (representante),Representante,9104.7,702.98,172.16,84.36,175.74,24.74,27.48,21.09,120
+CTE00878,2026-03-26,Capital (filial própria),Filial própria,156.9,254.8,72.92,30.58,0.0,8.87,6.46,7.64,120
+CTE00178,2026-03-27,Sudoeste (representante),Representante,517.2,251.45,152.66,30.17,52.8,9.25,6.28,7.54,120
+CTE00078,2026-03-27,Interior Leste (representante),Representante,357.0,214.39,59.39,25.73,53.6,8.42,7.45,6.43,120
+CTE00857,2026-03-28,Interior Leste (representante),Representante,9087.8,644.19,165.67,77.3,161.05,31.46,18.28,19.33,120
+CTE00206,2026-03-28,Capital (filial própria),Filial própria,7972.5,581.42,151.73,69.77,0.0,21.37,15.66,17.44,120
+CTE00607,2026-03-28,Oeste B (representante),Representante,563.2,462.69,339.5,55.52,92.54,22.44,19.61,13.88,120
+CTE00196,2026-03-28,Capital (filial própria),Filial própria,585.5,198.52,52.66,23.82,0.0,6.78,5.04,5.96,120
+CTE00125,2026-03-28,Capital (filial própria),Filial própria,308.4,222.16,62.5,26.66,0.0,8.55,7.63,6.66,120
+CTE00047,2026-03-28,Capital (filial própria),Filial própria,585.0,168.65,42.61,20.24,0.0,5.95,4.9,5.06,120
+CTE00309,2026-03-28,Capital (filial própria),Filial própria,550.5,253.04,74.3,30.36,0.0,8.68,10.96,7.59,120
+CTE00696,2026-03-28,Interior Norte (representante),Representante,287.9,219.13,48.68,26.3,54.78,7.51,4.68,6.57,120
+CTE00159,2026-03-28,Interior Leste (representante),Representante,56.9,178.9,49.57,21.47,44.72,7.3,7.79,5.37,120
+CTE00438,2026-03-28,Interior Norte (representante),Representante,258.4,204.19,44.48,24.5,51.05,7.81,6.48,6.13,120
+CTE00810,2026-03-28,Sudoeste (representante),Representante,43.8,273.26,178.86,32.79,57.38,9.14,5.57,8.2,120
+CTE00808,2026-03-28,Capital (filial própria),Filial própria,256.1,183.07,47.4,21.97,0.0,8.42,8.15,5.49,120
+CTE00074,2026-03-29,Capital (filial própria),Filial própria,407.7,218.97,54.69,26.28,0.0,9.38,5.17,6.57,120
+CTE00784,2026-03-29,Interior Leste (representante),Representante,7078.8,516.8,130.46,62.02,129.2,18.55,18.29,15.5,120
+CTE00065,2026-03-29,Interior Leste (representante),Representante,279.2,248.36,65.65,29.8,62.09,8.68,7.36,7.45,120
+CTE00508,2026-03-29,Oeste B (representante),Representante,293.6,394.53,319.08,47.34,78.91,12.18,17.6,11.84,120
+CTE00846,2026-03-29,Fronteira (filial própria),Filial própria,259.9,372.36,300.5,44.68,0.0,12.9,16.18,11.17,120
+CTE00843,2026-03-29,Interior Norte (representante),Representante,4224.8,463.46,114.38,55.62,115.86,17.76,17.18,13.9,120
+CTE00404,2026-03-29,Capital (filial própria),Filial própria,298.5,272.31,76.08,32.68,0.0,9.91,12.2,8.17,120
+CTE00896,2026-03-29,Fronteira (filial própria),Filial própria,433.0,302.88,258.6,36.35,0.0,14.14,14.92,9.09,120
+CTE00284,2026-03-29,Capital (filial própria),Filial própria,35.3,255.86,64.18,30.7,0.0,12.15,9.69,7.68,120
+CTE00505,2026-03-29,Interior Norte (representante),Representante,302.3,241.1,54.39,28.93,60.28,8.48,5.0,7.23,120
+CTE00651,2026-03-29,Interior Norte (representante),Representante,254.3,195.99,45.7,23.52,49.0,7.73,4.31,5.88,120
+CTE00358,2026-03-29,Oeste A (representante),Representante,46.9,295.33,230.61,35.44,59.07,14.45,6.06,8.86,120
+CTE00611,2026-03-29,Interior Norte (representante),Representante,276.2,225.49,54.79,27.06,56.37,7.03,7.65,6.76,120
+CTE00495,2026-03-30,Oeste A (representante),Representante,7166.3,659.99,554.18,79.2,132.0,32.26,27.88,19.8,120
+CTE00673,2026-03-30,Sudoeste (representante),Representante,74.7,264.94,177.96,31.79,55.64,9.11,10.9,7.95,120
+CTE00097,2026-03-30,Capital (filial própria),Filial própria,4995.9,454.75,115.95,54.57,0.0,14.71,19.7,13.64,120
+CTE00190,2026-03-30,Capital (filial própria),Filial própria,385.0,170.23,47.08,20.43,0.0,6.66,3.81,5.11,120
+CTE00067,2026-03-30,Interior Norte (representante),Representante,154.0,139.9,31.14,16.79,34.98,5.09,5.67,4.2,120
+CTE00029,2026-03-30,Capital (filial própria),Filial própria,322.1,197.99,52.78,23.76,0.0,6.5,5.51,5.94,120
+CTE00197,2026-03-30,Interior Leste (representante),Representante,282.0,170.22,45.64,20.43,42.56,7.8,5.69,5.11,120
+CTE00859,2026-03-30,Capital (filial própria),Filial própria,269.0,291.59,71.61,34.99,0.0,13.41,10.36,8.75,120
+CTE00496,2026-03-30,Interior Norte (representante),Representante,406.4,271.57,68.52,32.59,67.89,10.08,6.46,8.15,120
+CTE00512,2026-03-30,Oeste B (representante),Representante,214.3,298.47,236.31,35.82,59.69,10.5,10.82,8.95,120
+CTE00432,2026-03-30,Oeste A (representante),Representante,5637.1,612.47,499.87,73.5,122.49,21.23,24.82,18.37,120
+CTE00091,2026-03-30,Capital (filial própria),Filial própria,3618.8,388.69,103.55,46.64,0.0,13.19,8.55,11.66,120
+CTE00174,2026-03-30,Sudoeste (representante),Representante,8988.3,642.03,450.4,77.04,134.83,25.47,28.81,19.26,120
+CTE00314,2026-03-30,Capital (filial própria),Filial própria,431.8,207.48,54.5,24.9,0.0,8.36,5.67,6.22,120
+CTE00829,2026-03-30,Oeste B (representante),Representante,174.1,335.13,264.31,40.22,67.03,14.45,13.76,10.05,120
+CTE00460,2026-03-31,Interior Leste (representante),Representante,52.2,222.7,60.91,26.72,55.68,7.14,4.75,6.68,120
+CTE00602,2026-03-31,Oeste A (representante),Representante,340.0,316.15,282.59,37.94,63.23,10.8,7.27,9.48,120
+CTE00803,2026-03-31,Fronteira (filial própria),Filial própria,192.5,375.85,286.49,45.1,0.0,17.91,13.06,11.28,120
+CTE00442,2026-03-31,Capital (filial própria),Filial própria,435.1,205.97,56.29,24.72,0.0,8.38,10.25,6.18,120
+CTE00813,2026-03-31,Sudoeste (representante),Representante,4747.7,442.95,288.29,53.15,93.02,16.14,16.21,13.29,120
+CTE00399,2026-03-31,Interior Norte (representante),Representante,528.9,254.54,61.14,30.54,63.64,12.53,10.56,7.64,120
+CTE00539,2026-03-31,Capital (filial própria),Filial própria,269.2,208.58,55.27,25.03,0.0,7.1,8.04,6.26,120
+CTE00183,2026-03-31,Interior Norte (representante),Representante,7760.2,493.67,118.16,59.24,123.42,21.74,13.87,14.81,120
+CTE00670,2026-03-31,Interior Norte (representante),Representante,9968.9,675.99,160.47,81.12,169.0,24.94,30.32,20.28,120
+CTE00325,2026-03-31,Oeste B (representante),Representante,9288.6,733.68,625.15,88.04,146.74,34.3,35.53,22.01,120
+CTE00758,2026-03-31,Sudoeste (representante),Representante,155.4,295.71,193.29,35.49,62.1,12.32,10.78,8.87,120
+CTE00221,2026-03-31,Capital (filial própria),Filial própria,19.6,258.65,65.9,31.04,0.0,10.59,6.55,7.76,120
+CTE00157,2026-03-31,Capital (filial própria),Filial própria,9846.3,679.4,178.44,81.53,0.0,29.8,24.54,20.38,120
+CTE00898,2026-04-01,Capital (filial própria),Filial própria,527.1,241.42,66.2,28.97,0.0,10.6,10.29,7.24,120
+CTE00273,2026-04-01,Capital (filial própria),Filial própria,205.4,198.16,54.13,23.78,0.0,9.69,4.77,5.94,120
+CTE00516,2026-04-02,Capital (filial própria),Filial própria,204.9,196.28,53.88,23.55,0.0,8.18,7.46,5.89,120
+CTE00732,2026-04-02,Capital (filial própria),Filial própria,477.3,239.33,65.1,28.72,0.0,11.49,8.81,7.18,120
+CTE00020,2026-04-03,Interior Leste (representante),Representante,9672.0,766.45,217.62,91.97,191.61,33.73,24.77,22.99,120
+CTE00311,2026-04-03,Interior Norte (representante),Representante,9998.4,596.63,140.68,71.6,149.16,19.9,25.96,17.9,120
+CTE00044,2026-04-03,Capital (filial própria),Filial própria,4236.7,396.5,111.42,47.58,0.0,15.08,16.01,11.9,120
+CTE00739,2026-04-03,Capital (filial própria),Filial própria,469.8,225.07,56.46,27.01,0.0,8.26,9.75,6.75,120
+CTE00557,2026-04-03,Capital (filial própria),Filial própria,314.4,220.58,61.88,26.47,0.0,8.27,7.69,6.62,120
+CTE00764,2026-04-03,Capital (filial própria),Filial própria,535.3,248.19,68.35,29.78,0.0,10.93,6.45,7.45,120
+CTE00774,2026-04-04,Oeste B (representante),Representante,503.0,406.78,304.34,48.81,81.36,18.99,17.01,12.2,120
+CTE00482,2026-04-04,Capital (filial própria),Filial própria,172.2,272.65,74.87,32.72,0.0,9.6,12.95,8.18,120
+CTE00561,2026-04-04,Capital (filial própria),Filial própria,9110.9,697.56,182.3,83.71,0.0,30.25,23.06,20.93,120
+CTE00313,2026-04-05,Capital (filial própria),Filial própria,94.1,179.45,46.94,21.53,0.0,7.85,7.64,5.38,120
+CTE00483,2026-04-05,Interior Norte (representante),Representante,4054.2,357.11,79.79,42.85,89.28,17.47,12.26,10.71,120
+CTE00201,2026-04-05,Oeste A (representante),Representante,8229.8,619.52,576.55,74.34,123.9,30.57,23.47,18.59,120
+CTE00416,2026-04-06,Capital (filial própria),Filial própria,144.6,211.75,62.59,25.41,0.0,7.24,10.16,6.35,120
+CTE00886,2026-04-06,Capital (filial própria),Filial própria,7843.2,613.96,172.27,73.68,0.0,25.32,16.62,18.42,120
+CTE00634,2026-04-06,Capital (filial própria),Filial própria,3115.4,318.24,80.58,38.19,0.0,15.53,7.41,9.55,120
+CTE00833,2026-04-07,Capital (filial própria),Filial própria,6885.3,524.49,135.58,62.94,0.0,22.64,14.37,15.73,120
+CTE00668,2026-04-08,Sudoeste (representante),Representante,111.6,359.61,223.34,43.15,75.52,12.79,11.12,10.79,120
+CTE00664,2026-04-08,Capital (filial própria),Filial própria,583.0,179.49,50.78,21.54,0.0,5.42,4.95,5.38,120
+CTE00621,2026-04-09,Oeste A (representante),Representante,269.1,354.97,316.37,42.6,70.99,13.45,8.83,10.65,120
+CTE00515,2026-04-09,Capital (filial própria),Filial própria,195.7,300.61,85.42,36.07,0.0,12.65,8.02,9.02,120
+CTE00770,2026-04-11,Interior Leste (representante),Representante,578.9,260.69,69.75,31.28,65.17,11.97,5.39,7.82,120
+CTE00142,2026-04-11,Interior Norte (representante),Representante,494.9,234.33,52.43,28.12,58.58,7.46,8.15,7.03,120
+CTE00175,2026-04-12,Capital (filial própria),Filial própria,195.4,206.05,52.6,24.73,0.0,7.1,4.97,6.18,120
+CTE00943,2026-04-13,Capital (filial própria),Filial própria,23.7,211.52,52.18,25.38,0.0,9.74,4.43,6.35,120
+CTE00457,2026-04-13,Sudoeste (representante),Representante,46.5,299.04,179.3,35.88,62.8,14.59,14.06,8.97,120
+CTE00685,2026-04-13,Interior Leste (representante),Representante,426.0,217.99,53.62,26.16,54.5,7.43,5.35,6.54,120
+CTE00601,2026-04-13,Interior Norte (representante),Representante,3237.1,363.91,82.43,43.67,90.98,12.6,11.94,10.92,120
+CTE00620,2026-04-14,Capital (filial própria),Filial própria,580.4,301.06,73.82,36.13,0.0,9.35,10.53,9.03,120
+CTE00890,2026-04-14,Interior Leste (representante),Representante,270.3,227.4,65.48,27.29,56.85,7.3,6.09,6.82,120
+CTE00450,2026-04-15,Interior Leste (representante),Representante,25.6,239.88,61.35,28.79,59.97,11.94,5.37,7.2,120
+CTE00888,2026-04-15,Capital (filial própria),Filial própria,437.6,263.2,76.63,31.58,0.0,8.75,10.17,7.9,120
+CTE00750,2026-04-15,Oeste B (representante),Representante,268.6,371.94,316.03,44.63,74.39,14.3,14.15,11.16,120
+CTE00733,2026-04-15,Capital (filial própria),Filial própria,247.0,181.81,48.78,21.82,0.0,7.22,5.02,5.45,120
+CTE00295,2026-04-17,Oeste B (representante),Representante,497.9,357.59,313.78,42.91,71.52,16.77,7.39,10.73,120
+CTE00575,2026-04-19,Oeste B (representante),Representante,101.0,293.74,254.0,35.25,58.75,10.58,10.02,8.81,120
+CTE00257,2026-04-19,Oeste A (representante),Representante,205.6,269.86,250.45,32.38,53.97,9.7,10.64,8.1,120
+CTE00854,2026-04-20,Fronteira (filial própria),Filial própria,413.7,224.7,162.29,26.96,0.0,9.22,7.56,6.74,120
+CTE00444,2026-04-21,Capital (filial própria),Filial própria,5016.4,453.99,112.84,54.48,0.0,17.7,15.69,13.62,120
+CTE00542,2026-04-21,Interior Norte (representante),Representante,422.2,195.78,48.25,23.49,48.94,8.58,9.55,5.87,120
+CTE00604,2026-04-21,Interior Leste (representante),Representante,30.7,243.3,61.6,29.2,60.82,10.26,12.05,7.3,120
+CTE00876,2026-04-22,Fronteira (filial própria),Filial própria,5483.1,507.47,377.08,60.9,0.0,18.06,12.24,15.22,120
+CTE00446,2026-04-22,Interior Leste (representante),Representante,3464.8,415.41,110.87,49.85,103.85,16.52,14.84,12.46,120
+CTE00938,2026-04-22,Capital (filial própria),Filial própria,4893.3,396.21,117.6,47.55,0.0,15.49,12.21,11.89,120
+CTE00120,2026-04-23,Interior Leste (representante),Representante,118.2,215.6,61.62,25.87,53.9,9.97,5.04,6.47,120
+CTE00230,2026-04-23,Capital (filial própria),Filial própria,3176.4,323.23,85.58,38.79,0.0,14.49,15.0,9.7,120
+CTE00779,2026-04-23,Oeste A (representante),Representante,8219.5,635.74,565.37,76.29,127.15,30.26,24.27,19.07,120
+CTE00581,2026-04-23,Interior Norte (representante),Representante,341.9,275.04,67.92,33.0,68.76,10.61,8.19,8.25,120
+CTE00527,2026-04-24,Sudoeste (representante),Representante,16.0,303.15,213.37,36.38,63.66,14.38,7.9,9.09,120
+CTE00287,2026-04-25,Capital (filial própria),Filial própria,8727.6,556.41,153.94,66.77,0.0,26.54,12.64,16.69,120
+CTE00261,2026-04-25,Capital (filial própria),Filial própria,188.1,290.29,74.31,34.83,0.0,11.82,7.37,8.71,120
+CTE00218,2026-04-26,Capital (filial própria),Filial própria,117.3,176.83,47.47,21.22,0.0,6.32,6.72,5.3,120
+CTE00900,2026-04-27,Interior Norte (representante),Representante,128.2,197.26,46.11,23.67,49.32,6.96,8.2,5.92,120
+CTE00011,2026-04-27,Capital (filial própria),Filial própria,254.5,261.7,70.53,31.4,0.0,8.01,9.35,7.85,120
+CTE00189,2026-04-27,Interior Leste (representante),Representante,8017.3,604.68,147.95,72.56,151.17,29.91,22.34,18.14,120
+CTE00101,2026-04-27,Fronteira (filial própria),Filial própria,100.6,323.71,237.82,38.85,0.0,13.95,7.79,9.71,120
+CTE00765,2026-04-27,Fronteira (filial própria),Filial própria,365.5,324.78,259.17,38.97,0.0,10.14,12.64,9.74,120
+CTE00337,2026-04-27,Capital (filial própria),Filial própria,438.9,235.99,65.01,28.32,0.0,9.49,8.51,7.08,120
+CTE00292,2026-04-27,Capital (filial própria),Filial própria,112.1,276.04,72.2,33.12,0.0,10.46,12.76,8.28,120
+CTE00140,2026-04-28,Capital (filial própria),Filial própria,370.1,176.3,46.72,21.16,0.0,7.73,3.74,5.29,120
+CTE00928,2026-04-28,Oeste B (representante),Representante,56.2,379.71,324.38,45.57,75.94,16.99,9.71,11.39,120
+CTE00520,2026-04-28,Oeste B (representante),Representante,9520.2,706.37,519.05,84.76,141.27,22.5,34.69,21.19,120
+CTE00487,2026-04-28,Interior Norte (representante),Representante,9910.3,667.1,154.59,80.05,166.78,27.78,20.52,20.01,120
+CTE00773,2026-04-28,Interior Leste (representante),Representante,276.0,204.18,53.48,24.5,51.04,8.53,6.21,6.13,120
+CTE00070,2026-04-28,Interior Norte (representante),Representante,428.2,189.86,48.08,22.78,47.46,7.89,7.47,5.7,120
+CTE00072,2026-04-28,Interior Norte (representante),Representante,14.4,282.04,70.82,33.84,70.51,11.44,13.67,8.46,120
+CTE00382,2026-04-28,Sudoeste (representante),Representante,76.2,302.31,210.49,36.28,63.49,13.42,9.45,9.07,120
+CTE00883,2026-04-28,Sudoeste (representante),Representante,348.4,327.23,210.62,39.27,68.72,13.09,9.23,9.82,120
+CTE00193,2026-04-28,Capital (filial própria),Filial própria,461.2,332.41,86.47,39.89,0.0,12.08,13.42,9.97,120
+CTE00642,2026-04-28,Oeste A (representante),Representante,6058.9,533.56,457.89,64.03,106.71,17.68,15.92,16.01,120
+CTE00714,2026-04-28,Fronteira (filial própria),Filial própria,8410.3,714.29,544.36,85.71,0.0,26.5,16.05,21.43,120
+CTE00249,2026-04-29,Capital (filial própria),Filial própria,162.0,274.7,75.53,32.96,0.0,13.57,6.97,8.24,120
+CTE00180,2026-04-29,Interior Leste (representante),Representante,233.0,134.3,37.82,16.12,33.58,4.11,3.46,4.03,120
+CTE00932,2026-04-29,Capital (filial própria),Filial própria,503.3,234.76,64.03,28.17,0.0,8.19,7.77,7.04,120
+CTE00639,2026-04-29,Oeste A (representante),Representante,133.1,262.07,209.5,31.45,52.41,11.69,11.41,7.86,120
+CTE00850,2026-04-29,Sudoeste (representante),Representante,263.7,301.41,185.33,36.17,63.3,13.93,13.57,9.04,120
+CTE00820,2026-04-29,Capital (filial própria),Filial própria,349.7,301.31,80.95,36.16,0.0,13.81,12.06,9.04,120
+CTE00310,2026-04-29,Capital (filial própria),Filial própria,194.1,168.27,43.53,20.19,0.0,7.14,3.55,5.05,120
+CTE00427,2026-04-29,Capital (filial própria),Filial própria,295.2,239.3,58.82,28.72,0.0,9.94,5.64,7.18,120
+CTE00933,2026-04-29,Interior Norte (representante),Representante,560.5,200.21,52.69,24.03,50.05,9.48,5.51,6.01,120
+CTE00523,2026-04-29,Capital (filial própria),Filial própria,8357.2,613.86,173.23,73.66,0.0,25.46,21.12,18.42,120
+CTE00431,2026-04-29,Fronteira (filial própria),Filial própria,402.1,331.87,259.62,39.82,0.0,14.25,11.11,9.96,120
+CTE00884,2026-04-29,Interior Norte (representante),Representante,5459.9,439.71,97.72,52.77,109.93,21.63,10.87,13.19,120
+CTE00057,2026-04-29,Interior Norte (representante),Representante,581.1,264.56,58.08,31.75,66.14,10.57,7.36,7.94,120
+CTE00631,2026-04-29,Fronteira (filial própria),Filial própria,270.9,321.8,242.41,38.62,0.0,12.01,15.56,9.65,120
+CTE00350,2026-04-29,Capital (filial própria),Filial própria,559.8,212.91,62.97,25.55,0.0,8.28,6.5,6.39,120
+CTE00674,2026-04-29,Interior Leste (representante),Representante,8787.4,601.5,151.83,72.18,150.38,23.63,26.07,18.04,120
+CTE00532,2026-04-30,Interior Leste (representante),Representante,8028.5,587.57,150.74,70.51,146.89,24.13,18.18,17.63,120
+CTE00632,2026-04-30,Oeste B (representante),Representante,426.1,313.16,264.29,37.58,62.63,9.92,9.84,9.39,120
+CTE00947,2026-04-30,Interior Leste (representante),Representante,392.9,197.28,54.87,23.67,49.32,6.01,6.96,5.92,120
+CTE00275,2026-04-30,Interior Leste (representante),Representante,5463.5,480.85,138.06,57.7,120.21,23.61,17.51,14.43,120
+CTE00613,2026-04-30,Sudoeste (representante),Representante,14.0,259.73,182.13,31.17,54.54,12.96,9.25,7.79,120
+CTE00622,2026-04-30,Interior Norte (representante),Representante,273.8,243.81,55.02,29.26,60.95,7.99,11.92,7.31,120
+CTE00185,2026-04-30,Oeste A (representante),Representante,591.4,400.25,326.02,48.03,80.05,16.44,12.79,12.01,120
+CTE00169,2026-04-30,Capital (filial própria),Filial própria,4811.8,486.6,135.47,58.39,0.0,18.29,21.1,14.6,120
+CTE00106,2026-04-30,Interior Leste (representante),Representante,208.5,289.19,83.48,34.7,72.3,10.97,6.89,8.68,120
+CTE00056,2026-04-30,Oeste A (representante),Representante,392.8,356.78,326.87,42.81,71.36,16.66,12.26,10.7,120
+CTE00905,2026-04-30,Sudoeste (representante),Representante,284.1,249.48,157.13,29.94,52.39,11.17,10.59,7.48,120
+CTE00315,2026-04-30,Capital (filial própria),Filial própria,364.5,255.59,75.84,30.67,0.0,10.72,8.13,7.67,120
+CTE00391,2026-04-30,Interior Leste (representante),Representante,9804.5,732.62,206.37,87.91,183.16,24.84,33.69,21.98,120
+CTE00222,2026-04-30,Interior Norte (representante),Representante,578.8,250.3,62.03,30.04,62.58,11.71,7.11,7.51,120
+CTE00827,2026-04-30,Interior Leste (representante),Representante,200.0,254.02,62.52,30.48,63.5,12.46,8.81,7.62,120
+CTE00037,2026-04-30,Capital (filial própria),Filial própria,24.3,266.87,68.26,32.02,0.0,12.12,9.91,8.01,120
+CTE00305,2026-05-01,Oeste B (representante),Representante,5262.9,591.93,514.56,71.03,118.39,25.13,20.71,17.76,120
+CTE00466,2026-05-01,Interior Leste (representante),Representante,47.7,135.55,37.72,16.27,33.89,6.4,2.98,4.07,120
+CTE00191,2026-05-01,Sudoeste (representante),Representante,234.0,278.09,182.49,33.37,58.4,11.95,6.42,8.34,120
+CTE00552,2026-05-02,Capital (filial própria),Filial própria,502.3,209.56,59.33,25.15,0.0,9.45,8.81,6.29,120
+CTE00944,2026-05-02,Interior Norte (representante),Representante,4717.5,385.98,99.84,46.32,96.5,14.67,13.64,11.58,120
+CTE00640,2026-05-03,Oeste B (representante),Representante,6568.1,615.52,477.98,73.86,123.1,22.77,15.31,18.47,120
+CTE00181,2026-05-03,Fronteira (filial própria),Filial própria,476.0,308.17,226.84,36.98,0.0,10.06,11.67,9.25,120
+CTE00793,2026-05-04,Capital (filial própria),Filial própria,9130.2,688.72,186.0,82.65,0.0,29.7,28.18,20.66,120
+CTE00549,2026-05-04,Oeste A (representante),Representante,418.3,365.58,310.49,43.87,73.12,14.91,10.4,10.97,120
+CTE00855,2026-05-05,Capital (filial própria),Filial própria,45.9,223.02,55.56,26.76,0.0,10.14,9.63,6.69,120
+CTE00577,2026-05-05,Fronteira (filial própria),Filial própria,61.0,348.3,280.42,41.8,0.0,13.22,11.79,10.45,120
+CTE00162,2026-05-05,Fronteira (filial própria),Filial própria,534.7,301.91,217.2,36.23,0.0,12.08,12.02,9.06,120
+CTE00199,2026-05-06,Capital (filial própria),Filial própria,552.0,335.54,96.25,40.26,0.0,15.46,15.43,10.07,120
+CTE00583,2026-05-06,Capital (filial própria),Filial própria,590.9,258.43,64.78,31.01,0.0,11.2,10.43,7.75,120
+CTE00137,2026-05-07,Sudoeste (representante),Representante,45.8,246.43,165.56,29.57,51.75,10.98,6.37,7.39,120
+CTE00713,2026-05-07,Oeste A (representante),Representante,543.7,355.57,289.71,42.67,71.11,15.44,14.61,10.67,120
+CTE00692,2026-05-08,Fronteira (filial própria),Filial própria,9251.9,742.04,534.97,89.04,0.0,30.34,31.69,22.26,120
+CTE00338,2026-05-09,Interior Leste (representante),Representante,519.8,276.37,78.6,33.16,69.09,12.98,7.35,8.29,120
+CTE00449,2026-05-09,Capital (filial própria),Filial própria,292.7,173.86,44.06,20.86,0.0,8.62,3.6,5.22,120
+CTE00630,2026-05-09,Oeste A (representante),Representante,342.9,314.19,287.39,37.7,62.84,12.99,13.31,9.43,120
+CTE00088,2026-05-09,Interior Norte (representante),Representante,60.7,198.37,45.11,23.8,49.59,9.25,8.07,5.95,120
+CTE00366,2026-05-09,Interior Norte (representante),Representante,451.3,212.88,54.51,25.55,53.22,7.83,8.7,6.39,120
+CTE00798,2026-05-10,Capital (filial própria),Filial própria,239.7,214.09,59.85,25.69,0.0,7.42,5.4,6.42,120
+CTE00777,2026-05-10,Interior Leste (representante),Representante,532.2,228.54,59.27,27.42,57.14,7.72,11.31,6.86,120
+CTE00437,2026-05-10,Capital (filial própria),Filial própria,380.8,161.6,42.54,19.39,0.0,5.26,6.39,4.85,120
+CTE00517,2026-05-10,Capital (filial própria),Filial própria,419.5,268.87,79.73,32.26,0.0,9.44,9.1,8.07,120
+CTE00741,2026-05-11,Capital (filial própria),Filial própria,484.3,251.84,67.23,30.22,0.0,9.68,10.63,7.56,120
+CTE00435,2026-05-11,Capital (filial própria),Filial própria,122.5,299.09,79.22,35.89,0.0,14.59,14.72,8.97,120
+CTE00927,2026-05-11,Capital (filial própria),Filial própria,6256.5,471.12,137.48,56.53,0.0,20.52,17.48,14.13,120
+CTE00486,2026-05-11,Interior Norte (representante),Representante,217.3,136.54,29.82,16.38,34.14,6.66,5.2,4.1,120
+CTE00736,2026-05-11,Interior Leste (representante),Representante,6000.2,543.42,160.84,65.21,135.85,26.97,26.21,16.3,120
+CTE00327,2026-05-11,Oeste A (representante),Representante,7936.9,652.21,523.29,78.27,130.44,24.26,21.0,19.57,120
+CTE00504,2026-05-12,Interior Norte (representante),Representante,204.1,265.96,62.28,31.92,66.49,12.36,6.97,7.98,120
+CTE00343,2026-05-12,Oeste A (representante),Representante,336.5,332.17,281.76,39.86,66.43,13.45,6.71,9.97,120
+CTE00569,2026-05-12,Capital (filial própria),Filial própria,7139.5,433.51,120.94,52.02,0.0,16.89,13.45,13.01,120
+CTE00454,2026-05-13,Capital (filial própria),Filial própria,599.7,195.28,51.72,23.43,0.0,8.11,9.11,5.86,120
+CTE00293,2026-05-13,Fronteira (filial própria),Filial própria,597.6,343.59,268.87,41.23,0.0,15.9,7.04,10.31,120
+CTE00745,2026-05-14,Interior Norte (representante),Representante,36.2,199.32,45.75,23.92,49.83,8.51,6.8,5.98,120
+CTE00210,2026-05-14,Interior Norte (representante),Representante,169.2,171.95,37.99,20.63,42.99,6.28,7.66,5.16,120
+CTE00258,2026-05-15,Capital (filial própria),Filial própria,391.4,168.86,42.77,20.26,0.0,5.81,7.08,5.07,120
+CTE00412,2026-05-15,Interior Leste (representante),Representante,420.7,266.21,74.49,31.95,66.55,10.17,6.77,7.99,120
+CTE00742,2026-05-15,Capital (filial própria),Filial própria,203.6,246.55,63.23,29.59,0.0,10.1,7.02,7.4,120
+CTE00367,2026-05-15,Oeste A (representante),Representante,219.3,291.47,270.51,34.98,58.29,9.53,6.3,8.74,120
+CTE00365,2026-05-15,Interior Leste (representante),Representante,6934.1,510.2,133.1,61.22,127.55,15.87,22.23,15.31,120
+CTE00283,2026-05-16,Capital (filial própria),Filial própria,8867.0,585.66,151.87,70.28,0.0,22.38,26.7,17.57,120
+CTE00371,2026-05-16,Oeste A (representante),Representante,171.8,294.91,261.66,35.39,58.98,12.15,8.51,8.85,120
+CTE00946,2026-05-16,Capital (filial própria),Filial própria,7114.8,509.12,147.95,61.09,0.0,20.62,18.95,15.27,120
+CTE00769,2026-05-16,Capital (filial própria),Filial própria,199.1,221.08,61.73,26.53,0.0,10.98,9.05,6.63,120
+CTE00390,2026-05-17,Oeste B (representante),Representante,200.0,294.28,227.5,35.31,58.86,12.51,10.6,8.83,120
+CTE00864,2026-05-17,Interior Norte (representante),Representante,5210.4,406.95,95.24,48.83,101.74,19.43,11.79,12.21,120
+CTE00148,2026-05-18,Interior Norte (representante),Representante,134.0,165.84,39.68,19.9,41.46,7.87,5.1,4.98,120
+CTE00363,2026-05-18,Capital (filial própria),Filial própria,476.5,202.26,52.63,24.27,0.0,6.45,4.46,6.07,120
+CTE00513,2026-05-19,Capital (filial própria),Filial própria,5918.4,496.88,143.89,59.63,0.0,17.72,11.9,14.91,120
+CTE00139,2026-05-19,Oeste A (representante),Representante,104.6,277.03,258.28,33.24,55.41,13.73,9.96,8.31,120
+CTE00263,2026-05-19,Capital (filial própria),Filial própria,429.6,244.98,63.71,29.4,0.0,7.85,5.98,7.35,120
+CTE00597,2026-05-19,Interior Leste (representante),Representante,6865.8,431.24,110.74,51.75,107.81,18.96,14.93,12.94,120
+CTE00635,2026-05-20,Capital (filial própria),Filial própria,423.0,142.63,40.26,17.12,0.0,6.18,2.88,4.28,120
+CTE00706,2026-05-20,Interior Norte (representante),Representante,481.5,244.75,63.59,29.37,61.19,10.7,5.65,7.34,120
+CTE00357,2026-05-21,Oeste A (representante),Representante,12.1,213.93,167.62,25.67,42.79,10.46,5.68,6.42,120
+CTE00285,2026-05-21,Interior Norte (representante),Representante,6685.2,499.41,129.97,59.93,124.85,23.98,11.0,14.98,120
+CTE00254,2026-05-22,Capital (filial própria),Filial própria,458.9,194.66,52.82,23.36,0.0,8.6,7.21,5.84,120
+CTE00534,2026-05-22,Interior Leste (representante),Representante,5257.2,462.59,128.35,55.51,115.65,15.93,15.84,13.88,120
+CTE00679,2026-05-24,Capital (filial própria),Filial própria,3856.0,438.56,111.12,52.63,0.0,16.41,13.93,13.16,120
+CTE00324,2026-05-24,Interior Norte (representante),Representante,590.9,322.94,79.28,38.75,80.74,10.07,9.8,9.69,120
+CTE00545,2026-05-25,Capital (filial própria),Filial própria,446.9,278.61,69.89,33.43,0.0,8.78,12.76,8.36,120
+CTE00372,2026-05-25,Capital (filial própria),Filial própria,489.0,276.85,68.59,33.22,0.0,13.28,9.7,8.31,120
+CTE00830,2026-05-28,Capital (filial própria),Filial própria,41.5,141.55,39.82,16.99,0.0,5.81,5.57,4.25,120
+CTE00728,2026-05-28,Capital (filial própria),Filial própria,161.4,234.39,62.02,28.13,0.0,7.57,11.21,7.03,120
+CTE00281,2026-05-28,Capital (filial própria),Filial própria,8493.1,568.37,143.29,68.2,0.0,28.25,15.02,17.05,120
+CTE00135,2026-05-28,Interior Leste (representante),Representante,49.1,329.19,85.75,39.5,82.3,14.06,6.62,9.88,120
+CTE00445,2026-05-28,Capital (filial própria),Filial própria,297.3,280.71,75.5,33.69,0.0,13.95,11.7,8.42,120
+CTE00904,2026-05-28,Interior Norte (representante),Representante,453.3,120.0,29.28,14.4,30.0,5.84,4.7,3.6,120
+CTE00326,2026-05-28,Interior Leste (representante),Representante,33.7,191.19,51.11,22.94,47.8,8.33,5.19,5.74,120
+CTE00262,2026-05-28,Oeste B (representante),Representante,160.6,296.89,220.92,35.63,59.38,14.31,7.16,8.91,120
+CTE00479,2026-05-28,Interior Leste (representante),Representante,308.8,264.17,70.28,31.7,66.04,11.1,5.55,7.93,120
+CTE00171,2026-05-28,Capital (filial própria),Filial própria,242.0,274.12,69.98,32.89,0.0,9.29,11.43,8.22,120
+CTE00150,2026-05-28,Capital (filial própria),Filial própria,5354.0,407.38,105.3,48.89,0.0,17.98,12.59,12.22,120
+CTE00228,2026-05-28,Interior Norte (representante),Representante,370.5,229.68,56.79,27.56,57.42,8.0,10.03,6.89,120
+CTE00294,2026-05-28,Capital (filial própria),Filial própria,3411.9,354.62,95.86,42.55,0.0,14.72,15.33,10.64,120
+CTE00167,2026-05-28,Oeste B (representante),Representante,6516.9,621.52,506.68,74.58,124.3,21.67,25.37,18.65,120
+CTE00170,2026-05-28,Sudoeste (representante),Representante,148.5,296.43,196.97,35.57,62.25,10.5,10.78,8.89,120
+CTE00874,2026-05-28,Capital (filial própria),Filial própria,264.5,245.94,64.55,29.51,0.0,10.32,9.84,7.38,120
+CTE00144,2026-05-28,Interior Norte (representante),Representante,9504.1,590.12,152.39,70.81,147.53,28.95,25.09,17.7,120
+CTE00216,2026-05-29,Interior Leste (representante),Representante,273.2,172.32,43.95,20.68,43.08,6.12,6.51,5.17,120
+CTE00868,2026-05-29,Oeste A (representante),Representante,483.1,309.61,243.97,37.15,61.92,14.95,11.08,9.29,120
+CTE00763,2026-05-29,Capital (filial própria),Filial própria,372.9,251.08,69.13,30.13,0.0,9.78,11.32,7.53,120
+CTE00393,2026-05-29,Interior Norte (representante),Representante,552.3,264.28,67.7,31.71,66.07,12.94,11.85,7.93,120
+CTE00726,2026-05-29,Capital (filial própria),Filial própria,238.3,168.62,44.28,20.23,0.0,7.74,5.73,5.06,120
+CTE00052,2026-05-29,Capital (filial própria),Filial própria,559.4,236.37,61.26,28.36,0.0,10.26,8.39,7.09,120
+CTE00507,2026-05-29,Capital (filial própria),Filial própria,6891.1,508.44,145.1,61.01,0.0,20.88,14.23,15.25,120
+CTE00329,2026-05-29,Interior Leste (representante),Representante,12.6,211.92,57.33,25.43,52.98,6.8,7.05,6.36,120
+CTE00198,2026-05-29,Oeste B (representante),Representante,389.1,388.01,292.3,46.56,77.6,12.78,17.05,11.64,120
+CTE00381,2026-05-29,Interior Norte (representante),Representante,269.2,173.12,45.63,20.77,43.28,8.54,4.73,5.19,120
+CTE00656,2026-05-29,Capital (filial própria),Filial própria,7849.4,561.53,139.24,67.38,0.0,18.73,16.37,16.85,120
+CTE00415,2026-05-29,Capital (filial própria),Filial própria,209.8,211.07,61.32,25.33,0.0,10.26,6.93,6.33,120
+CTE00853,2026-05-29,Oeste B (representante),Representante,8861.7,719.9,566.79,86.39,143.98,33.5,27.05,21.6,120
+CTE00885,2026-05-29,Capital (filial própria),Filial própria,4516.4,430.25,109.43,51.63,0.0,16.3,21.2,12.91,120
+CTE00920,2026-05-30,Interior Norte (representante),Representante,382.1,189.74,41.47,22.77,47.44,8.2,5.0,5.69,120
+CTE00761,2026-05-30,Interior Leste (representante),Representante,397.1,270.74,79.85,32.49,67.68,11.75,5.85,8.12,120
+CTE00760,2026-05-30,Interior Norte (representante),Representante,143.2,286.27,61.85,34.35,71.57,11.83,8.41,8.59,120
+CTE00225,2026-05-30,Capital (filial própria),Filial própria,522.8,256.11,62.84,30.73,0.0,9.02,11.13,7.68,120
+CTE00541,2026-05-30,Sudoeste (representante),Representante,9983.7,652.6,383.12,78.31,137.05,32.17,24.98,19.58,120
+CTE00553,2026-05-30,Capital (filial própria),Filial própria,318.8,209.04,53.58,25.08,0.0,8.4,6.81,6.27,120
+CTE00149,2026-05-30,Interior Norte (representante),Representante,587.8,263.41,65.96,31.61,65.85,8.96,6.26,7.9,120
+CTE00783,2026-05-30,Interior Norte (representante),Representante,363.3,169.83,37.51,20.38,42.46,7.26,6.61,5.09,120
+CTE00014,2026-05-30,Oeste B (representante),Representante,6846.5,633.63,553.07,76.04,126.73,27.94,21.35,19.01,120
+CTE00547,2026-05-30,Capital (filial própria),Filial própria,54.1,201.46,55.51,24.18,0.0,8.56,5.58,6.04,120
+CTE00935,2026-05-30,Oeste A (representante),Representante,319.6,285.78,226.31,34.29,57.16,10.95,7.22,8.57,120
+CTE00003,2026-05-30,Oeste B (representante),Representante,8941.5,684.34,593.05,82.12,136.87,32.67,24.66,20.53,120
+CTE00109,2026-05-30,Capital (filial própria),Filial própria,156.3,270.11,71.38,32.41,0.0,8.6,5.66,8.1,120
+CTE00644,2026-05-30,Capital (filial própria),Filial própria,369.9,264.2,64.29,31.7,0.0,11.76,10.73,7.93,120
+CTE00907,2026-05-30,Interior Norte (representante),Representante,5301.5,470.6,103.23,56.47,117.65,15.17,18.49,14.12,120
+CTE00076,2026-05-30,Capital (filial própria),Filial própria,358.0,301.16,88.62,36.14,0.0,12.1,7.9,9.03,120
+CTE00134,2026-05-31,Capital (filial própria),Filial própria,367.7,226.59,66.58,27.19,0.0,8.07,9.4,6.8,120
+CTE00353,2026-05-31,Interior Norte (representante),Representante,550.8,249.8,56.59,29.98,62.45,12.12,6.06,7.49,120
+CTE00942,2026-05-31,Oeste B (representante),Representante,201.6,331.29,241.94,39.75,66.26,16.19,12.86,9.94,120
+CTE00096,2026-05-31,Interior Leste (representante),Representante,256.8,225.0,61.41,27.0,56.25,8.52,9.42,6.75,120
+CTE00478,2026-05-31,Interior Leste (representante),Representante,7214.8,582.2,154.77,69.86,145.55,27.25,29.02,17.47,120
+CTE00031,2026-05-31,Interior Leste (representante),Representante,105.5,247.42,67.04,29.69,61.86,9.51,6.1,7.42,120
+CTE00530,2026-05-31,Capital (filial própria),Filial própria,573.0,197.64,51.03,23.72,0.0,7.29,6.21,5.93,120
+CTE00424,2026-05-31,Capital (filial própria),Filial própria,428.9,288.41,77.23,34.61,0.0,12.71,6.03,8.65,120
+CTE00407,2026-05-31,Capital (filial própria),Filial própria,69.8,187.6,45.82,22.51,0.0,7.24,5.33,5.63,120
+CTE00895,2026-05-31,Oeste A (representante),Representante,8926.2,755.56,651.85,90.67,151.11,24.72,23.38,22.67,120
+CTE00546,2026-05-31,Interior Norte (representante),Representante,556.9,293.91,65.55,35.27,73.48,14.07,14.33,8.82,120
+CTE00271,2026-05-31,Capital (filial própria),Filial própria,5924.2,425.68,108.62,51.08,0.0,15.83,13.51,12.77,120
+CTE00502,2026-05-31,Fronteira (filial própria),Filial própria,78.5,327.73,248.69,39.33,0.0,15.75,10.1,9.83,120
+CTE00256,2026-05-31,Interior Leste (representante),Representante,8998.0,597.59,151.61,71.71,149.4,22.23,13.41,17.93,120
+CTE00893,2026-05-31,Capital (filial própria),Filial própria,8178.8,589.43,154.74,70.73,0.0,29.09,12.13,17.68,120
+CTE00209,2026-06-01,Capital (filial própria),Filial própria,137.2,207.33,60.67,24.88,0.0,9.29,6.19,6.22,120
+CTE00509,2026-06-01,Interior Norte (representante),Representante,410.0,248.55,57.35,29.83,62.14,11.28,8.9,7.46,120
+CTE00251,2026-06-01,Interior Leste (representante),Representante,572.4,224.95,54.75,26.99,56.24,7.98,4.93,6.75,120
+CTE00132,2026-06-01,Fronteira (filial própria),Filial própria,174.1,340.28,266.97,40.83,0.0,16.62,8.15,10.21,120
+CTE00918,2026-06-01,Capital (filial própria),Filial própria,7177.1,466.37,136.01,55.96,0.0,19.13,10.84,13.99,120
+CTE00356,2026-06-01,Interior Norte (representante),Representante,255.9,216.15,51.88,25.94,54.04,7.36,10.54,6.48,120
+CTE00694,2026-06-02,Capital (filial própria),Filial própria,3870.9,366.66,93.21,44.0,0.0,17.88,14.17,11.0,120
+CTE00423,2026-06-02,Capital (filial própria),Filial própria,388.6,206.92,52.18,24.83,0.0,9.97,7.17,6.21,120
+CTE00369,2026-06-02,Capital (filial própria),Filial própria,175.5,256.12,74.61,30.73,0.0,8.87,8.57,7.68,120
+CTE00568,2026-06-02,Capital (filial própria),Filial própria,474.2,291.48,82.61,34.98,0.0,9.99,9.78,8.74,120
+CTE00354,2026-06-04,Interior Norte (representante),Representante,7112.6,495.5,118.39,59.46,123.88,24.51,24.2,14.86,120
+CTE00662,2026-06-04,Fronteira (filial própria),Filial própria,427.3,383.25,321.65,45.99,0.0,18.77,13.34,11.5,120
+CTE00452,2026-06-05,Fronteira (filial própria),Filial própria,8975.4,723.87,619.37,86.86,0.0,30.62,34.4,21.72,120
+CTE00873,2026-06-05,Sudoeste (representante),Representante,512.1,318.55,207.57,38.23,66.9,10.59,14.03,9.56,120
+CTE00024,2026-06-05,Fronteira (filial própria),Filial própria,157.2,316.55,248.21,37.99,0.0,9.75,15.71,9.5,120
+CTE00738,2026-06-05,Capital (filial própria),Filial própria,295.7,196.36,49.76,23.56,0.0,8.86,5.91,5.89,120
+CTE00373,2026-06-06,Capital (filial própria),Filial própria,8282.0,585.7,157.31,70.28,0.0,20.83,17.51,17.57,120
+CTE00165,2026-06-06,Interior Norte (representante),Representante,174.4,229.03,55.31,27.48,57.26,9.78,8.48,6.87,120
+CTE00227,2026-06-06,Capital (filial própria),Filial própria,209.1,282.43,80.44,33.89,0.0,9.58,5.85,8.47,120
+CTE00266,2026-06-06,Capital (filial própria),Filial própria,383.1,260.81,77.44,31.3,0.0,11.25,9.89,7.82,120
+CTE00521,2026-06-07,Oeste B (representante),Representante,536.7,396.86,320.92,47.62,79.37,15.98,11.68,11.91,120
+CTE00815,2026-06-08,Capital (filial própria),Filial própria,9023.9,627.43,171.77,75.29,0.0,29.66,26.5,18.82,120
+CTE00208,2026-06-08,Interior Leste (representante),Representante,9949.7,678.06,171.71,81.37,169.52,30.09,26.97,20.34,120
+CTE00695,2026-06-08,Fronteira (filial própria),Filial própria,5067.7,566.84,464.18,68.02,0.0,26.83,21.55,17.01,120
+CTE00440,2026-06-08,Interior Leste (representante),Representante,3484.0,389.22,97.16,46.71,97.3,19.31,17.31,11.68,120
+CTE00554,2026-06-09,Fronteira (filial própria),Filial própria,545.2,321.56,236.8,38.59,0.0,9.87,12.1,9.65,120
+CTE00707,2026-06-10,Oeste A (representante),Representante,7299.4,684.8,633.75,82.18,136.96,31.88,31.62,20.54,120
+CTE00908,2026-06-10,Capital (filial própria),Filial própria,174.1,177.4,44.98,21.29,0.0,8.69,6.27,5.32,120
+CTE00138,2026-06-10,Interior Norte (representante),Representante,333.8,247.07,61.29,29.65,61.77,9.28,5.36,7.41,120
+CTE00255,2026-06-10,Capital (filial própria),Filial própria,7216.9,496.78,137.22,59.61,0.0,15.5,15.75,14.9,120
+CTE00881,2026-06-10,Interior Norte (representante),Representante,562.4,222.0,52.41,26.64,55.5,7.94,10.28,6.66,120
+CTE00500,2026-06-11,Interior Norte (representante),Representante,6886.8,540.46,135.71,64.86,135.12,20.97,16.25,16.21,120
+CTE00016,2026-06-12,Capital (filial própria),Filial própria,83.1,228.82,57.85,27.46,0.0,8.03,9.88,6.86,120
+CTE00510,2026-06-12,Capital (filial própria),Filial própria,403.5,362.8,100.08,43.54,0.0,13.23,11.88,10.88,120
+CTE00775,2026-06-12,Capital (filial própria),Filial própria,404.4,189.98,52.96,22.8,0.0,9.24,7.71,5.7,120
+CTE00095,2026-06-12,Capital (filial própria),Filial própria,6327.1,504.89,136.85,60.59,0.0,23.8,12.03,15.15,120
+CTE00202,2026-06-13,Sudoeste (representante),Representante,67.6,190.36,115.1,22.84,39.98,8.32,4.7,5.71,120
+CTE00511,2026-06-14,Capital (filial própria),Filial própria,197.7,175.0,45.66,21.0,0.0,6.24,6.98,5.25,120
+CTE00166,2026-06-14,Capital (filial própria),Filial própria,9510.7,589.71,168.8,70.77,0.0,26.36,18.9,17.69,120
+CTE00525,2026-06-15,Capital (filial própria),Filial própria,309.3,236.76,57.69,28.41,0.0,10.06,9.92,7.1,120
+CTE00030,2026-06-15,Interior Leste (representante),Representante,6074.2,422.41,115.85,50.69,105.6,17.33,10.51,12.67,120
+CTE00061,2026-06-15,Interior Leste (representante),Representante,425.6,258.4,75.06,31.01,64.6,7.92,7.37,7.75,120
+CTE00071,2026-06-16,Capital (filial própria),Filial própria,599.6,294.85,74.86,35.38,0.0,9.79,8.75,8.85,120
+CTE00194,2026-06-16,Oeste B (representante),Representante,274.0,264.93,227.75,31.79,52.99,9.29,11.28,7.95,120
+CTE00145,2026-06-16,Interior Norte (representante),Representante,342.2,224.21,53.53,26.91,56.05,9.79,7.89,6.73,120
+CTE00909,2026-06-16,Capital (filial própria),Filial própria,4286.7,405.02,115.25,48.6,0.0,13.06,19.72,12.15,120
+CTE00711,2026-06-16,Sudoeste (representante),Representante,9206.5,663.27,408.58,79.59,139.29,22.07,21.33,19.9,120
+CTE00862,2026-06-17,Interior Leste (representante),Representante,457.4,279.76,80.02,33.57,69.94,13.61,13.55,8.39,120
+CTE00524,2026-06-17,Interior Leste (representante),Representante,106.3,230.36,60.15,27.64,57.59,10.99,9.56,6.91,120
+CTE00093,2026-06-17,Interior Norte (representante),Representante,490.8,125.48,31.29,15.06,31.37,3.91,6.22,3.76,120
+CTE00124,2026-06-17,Interior Norte (representante),Representante,559.1,256.68,66.27,30.8,64.17,12.06,7.78,7.7,120
+CTE00831,2026-06-17,Interior Leste (representante),Representante,3019.0,314.58,77.24,37.75,78.64,15.22,9.52,9.44,120
+CTE00821,2026-06-17,Capital (filial própria),Filial própria,222.4,163.85,44.52,19.66,0.0,8.0,6.54,4.92,120
+CTE00267,2026-06-18,Capital (filial própria),Filial própria,104.1,249.49,63.72,29.94,0.0,10.4,11.05,7.48,120
+CTE00470,2026-06-18,Interior Norte (representante),Representante,193.6,160.43,40.98,19.25,40.11,7.8,5.1,4.81,120
+CTE00422,2026-06-18,Capital (filial própria),Filial própria,360.9,187.93,47.41,22.55,0.0,8.46,5.15,5.64,120
+CTE00880,2026-06-19,Interior Norte (representante),Representante,456.6,238.55,60.08,28.63,59.64,11.26,11.74,7.16,120
+CTE00564,2026-06-20,Interior Leste (representante),Representante,42.1,249.94,68.6,29.99,62.48,12.12,10.07,7.5,120
+CTE00383,2026-06-20,Oeste A (representante),Representante,315.8,245.63,195.43,29.48,49.13,10.69,10.12,7.37,120
+CTE00237,2026-06-21,Interior Norte (representante),Representante,131.1,212.7,51.11,25.52,53.18,6.45,9.76,6.38,120
+CTE00154,2026-06-21,Interior Norte (representante),Representante,449.9,245.34,55.95,29.44,61.34,8.45,8.44,7.36,120
+CTE00298,2026-06-23,Oeste A (representante),Representante,6585.7,612.82,490.08,73.54,122.56,23.78,24.95,18.38,120
+CTE00276,2026-06-23,Capital (filial própria),Filial própria,123.9,267.24,68.9,32.07,0.0,9.02,6.82,8.02,120
+CTE00022,2026-06-24,Capital (filial própria),Filial própria,5101.9,446.23,113.46,53.55,0.0,15.37,9.6,13.39,120
+CTE00168,2026-06-24,Oeste A (representante),Representante,64.0,285.33,259.28,34.24,57.07,13.56,13.04,8.56,120
+CTE00571,2026-06-24,Capital (filial própria),Filial própria,517.9,218.55,63.89,26.23,0.0,6.65,6.64,6.56,120
+CTE00361,2026-06-24,Sudoeste (representante),Representante,217.5,343.22,225.0,41.19,72.08,14.15,8.29,10.3,120
+CTE00844,2026-06-25,Interior Norte (representante),Representante,330.1,237.64,58.34,28.52,59.41,7.25,6.2,7.13,120
+CTE00098,2026-06-25,Capital (filial própria),Filial própria,481.0,246.15,68.86,29.54,0.0,8.69,9.89,7.38,120
+CTE00749,2026-06-25,Oeste A (representante),Representante,571.3,325.57,305.45,39.07,65.11,12.43,7.01,9.77,120
+CTE00912,2026-06-26,Oeste B (representante),Representante,202.9,399.11,294.1,47.89,79.82,12.03,19.32,11.97,120
+CTE00731,2026-06-26,Capital (filial própria),Filial própria,461.8,193.77,48.14,23.25,0.0,6.48,5.19,5.81,120
+CTE00006,2026-06-27,Sudoeste (representante),Representante,564.3,320.41,220.16,38.45,67.29,9.63,9.89,9.61,120
+CTE00282,2026-06-27,Capital (filial própria),Filial própria,541.7,262.25,66.01,31.47,0.0,8.61,8.29,7.87,120
+CTE00491,2026-06-27,Interior Leste (representante),Representante,7144.9,623.73,183.78,74.85,155.93,23.41,16.52,18.71,120
+CTE00307,2026-06-27,Capital (filial própria),Filial própria,51.4,216.32,61.72,25.96,0.0,7.42,4.64,6.49,120
+CTE00721,2026-06-27,Interior Norte (representante),Representante,459.5,244.2,54.75,29.3,61.05,11.74,10.66,7.33,120
+CTE00395,2026-06-27,Capital (filial própria),Filial própria,77.8,268.36,67.74,32.2,0.0,9.37,7.77,8.05,120
+CTE00403,2026-06-27,Oeste A (representante),Representante,169.8,285.29,220.97,34.23,57.06,11.78,11.17,8.56,120
+CTE00828,2026-06-27,Capital (filial própria),Filial própria,347.2,271.74,74.81,32.61,0.0,13.0,6.47,8.15,120
+CTE00182,2026-06-27,Fronteira (filial própria),Filial própria,48.0,356.26,262.25,42.75,0.0,14.88,8.21,10.69,120
+CTE00195,2026-06-27,Capital (filial própria),Filial própria,452.2,192.24,52.76,23.07,0.0,9.57,7.74,5.77,120
+CTE00418,2026-06-27,Oeste A (representante),Representante,8348.5,718.37,598.59,86.2,143.67,35.6,24.37,21.55,120
+CTE00835,2026-06-27,Interior Leste (representante),Representante,4904.3,487.81,135.06,58.54,121.95,21.01,22.34,14.63,120
+CTE00894,2026-06-27,Capital (filial própria),Filial própria,311.3,185.5,50.58,22.26,0.0,7.11,4.17,5.56,120
+CTE00720,2026-06-28,Sudoeste (representante),Representante,191.0,306.55,186.57,36.79,64.38,9.51,7.0,9.2,120
+CTE00875,2026-06-28,Interior Leste (representante),Representante,493.6,299.68,77.49,35.96,74.92,13.07,10.78,8.99,120
+CTE00436,2026-06-28,Capital (filial própria),Filial própria,7828.3,561.43,150.03,67.37,0.0,18.6,25.45,16.84,120
+CTE00840,2026-06-28,Interior Norte (representante),Representante,7027.1,497.08,109.01,59.65,124.27,18.5,24.49,14.91,120
+CTE00397,2026-06-28,Oeste B (representante),Representante,213.9,327.22,245.66,39.27,65.44,12.35,6.86,9.82,120
+CTE00832,2026-06-28,Interior Norte (representante),Representante,110.9,235.98,59.02,28.32,59.0,10.17,7.24,7.08,120
+CTE00585,2026-06-28,Fronteira (filial própria),Filial própria,8710.1,694.58,590.91,83.35,0.0,24.13,24.13,20.84,120
+CTE00147,2026-06-28,Capital (filial própria),Filial própria,6114.6,504.75,128.54,60.57,0.0,17.17,25.09,15.14,120
+CTE00579,2026-06-28,Oeste B (representante),Representante,5613.7,506.06,393.81,60.73,101.21,21.63,13.62,15.18,120
+CTE00268,2026-06-28,Capital (filial própria),Filial própria,407.3,245.22,70.59,29.43,0.0,7.72,9.26,7.36,120
+CTE00914,2026-06-28,Sudoeste (representante),Representante,156.7,262.26,179.78,31.47,55.07,12.98,9.89,7.87,120
+CTE00233,2026-06-28,Sudoeste (representante),Representante,9935.7,721.88,434.69,86.63,151.59,23.49,27.14,21.66,120
+CTE00693,2026-06-28,Capital (filial própria),Filial própria,532.7,288.57,84.84,34.63,0.0,9.02,13.75,8.66,120
+CTE00587,2026-06-28,Capital (filial própria),Filial própria,204.0,215.45,57.33,25.85,0.0,10.13,8.27,6.46,120
+CTE00641,2026-06-29,Interior Leste (representante),Representante,6550.3,453.58,119.64,54.43,113.4,18.03,22.38,13.61,120
+CTE00485,2026-06-29,Capital (filial própria),Filial própria,3330.8,298.11,78.37,35.77,0.0,9.7,7.71,8.94,120
+CTE00872,2026-06-29,Capital (filial própria),Filial própria,313.8,216.11,57.71,25.93,0.0,9.84,5.95,6.48,120
+CTE00112,2026-06-29,Capital (filial própria),Filial própria,582.2,226.84,58.56,27.22,0.0,8.88,6.76,6.81,120
+CTE00133,2026-06-29,Interior Norte (representante),Representante,68.7,120.0,28.15,14.4,30.0,4.21,5.23,3.6,120
+CTE00493,2026-06-29,Interior Leste (representante),Representante,5514.4,455.26,130.92,54.63,113.82,20.13,18.17,13.66,120
+CTE00617,2026-06-29,Interior Leste (representante),Representante,4020.8,327.49,85.1,39.3,81.87,10.84,12.1,9.82,120
+CTE00804,2026-06-29,Interior Leste (representante),Representante,129.9,255.61,72.01,30.67,63.9,10.97,12.23,7.67,120
+CTE00806,2026-06-29,Capital (filial própria),Filial própria,58.9,204.9,60.31,24.59,0.0,9.36,7.26,6.15,120
+CTE00595,2026-06-29,Capital (filial própria),Filial própria,528.6,321.25,89.34,38.55,0.0,11.36,15.12,9.64,120
+CTE00661,2026-06-29,Capital (filial própria),Filial própria,7323.7,614.23,153.54,73.71,0.0,27.55,17.73,18.43,120
+CTE00094,2026-06-29,Capital (filial própria),Filial própria,109.5,185.46,50.92,22.26,0.0,7.04,4.72,5.56,120
+CTE00417,2026-06-29,Capital (filial própria),Filial própria,4221.8,364.69,97.34,43.76,0.0,16.16,16.44,10.94,120
+CTE00152,2026-06-29,Fronteira (filial própria),Filial própria,360.5,276.59,224.18,33.19,0.0,9.93,9.94,8.3,120
+CTE00345,2026-06-29,Oeste A (representante),Representante,392.2,348.19,302.59,41.78,69.64,15.88,11.56,10.45,120
+CTE00917,2026-06-29,Capital (filial própria),Filial própria,312.4,186.52,46.57,22.38,0.0,8.38,4.16,5.6,120
+CTE00077,2026-06-30,Capital (filial própria),Filial própria,413.6,212.7,57.0,25.52,0.0,7.15,5.45,6.38,120
+CTE00458,2026-06-30,Interior Norte (representante),Representante,6504.6,543.57,120.22,65.23,135.89,18.19,20.01,16.31,120
+CTE00786,2026-06-30,Capital (filial própria),Filial própria,46.5,225.51,57.81,27.06,0.0,10.5,6.29,6.77,120
+CTE00578,2026-06-30,Interior Norte (representante),Representante,528.3,214.5,50.62,25.74,53.62,7.87,4.98,6.44,120
+CTE00066,2026-06-30,Interior Norte (representante),Representante,3525.1,364.18,83.93,43.7,91.04,15.18,11.43,10.93,120
+CTE00241,2026-06-30,Oeste B (representante),Representante,526.1,323.77,280.75,38.85,64.75,9.93,10.21,9.71,120
+CTE00837,2026-06-30,Oeste A (representante),Representante,215.3,278.93,237.02,33.47,55.79,10.54,8.94,8.37,120
+CTE00655,2026-06-30,Oeste B (representante),Representante,4996.5,534.08,447.06,64.09,106.82,17.15,12.54,16.02,120
+CTE00270,2026-06-30,Capital (filial própria),Filial própria,6517.6,492.79,145.83,59.13,0.0,17.79,24.29,14.78,120
+CTE00317,2026-06-30,Capital (filial própria),Filial própria,3798.1,392.57,110.01,47.11,0.0,19.1,10.66,11.78,120
+CTE00186,2026-06-30,Interior Leste (representante),Representante,426.6,211.14,51.41,25.34,52.78,7.68,6.89,6.33,120
+CTE00331,2026-06-30,Interior Leste (representante),Representante,562.8,184.99,46.67,22.2,46.25,6.07,5.75,5.55,120
+CTE00743,2026-07-01,Oeste B (representante),Representante,7024.1,731.25,576.74,87.75,146.25,24.95,17.6,21.94,120
+CTE00080,2026-07-01,Oeste A (representante),Representante,421.4,305.97,251.49,36.72,61.19,13.26,10.03,9.18,120
+CTE00048,2026-07-02,Capital (filial própria),Filial própria,9507.0,623.85,165.54,74.86,0.0,30.74,29.43,18.72,120
+CTE00009,2026-07-02,Capital (filial própria),Filial própria,451.2,261.96,65.59,31.44,0.0,10.86,9.06,7.86,120
+CTE00625,2026-07-02,Sudoeste (representante),Representante,9385.4,680.31,439.99,81.64,142.87,29.77,14.2,20.41,120
+CTE00160,2026-07-03,Oeste A (representante),Representante,3362.1,433.69,349.69,52.04,86.74,15.08,16.99,13.01,120
+CTE00494,2026-07-03,Capital (filial própria),Filial própria,3076.5,352.6,102.05,42.31,0.0,11.96,14.21,10.58,120
+CTE00046,2026-07-04,Oeste A (representante),Representante,62.2,320.68,270.39,38.48,64.14,13.01,6.89,9.62,120
+CTE00043,2026-07-04,Interior Leste (representante),Representante,374.4,214.38,59.79,25.73,53.6,10.44,5.55,6.43,120
+CTE00562,2026-07-04,Capital (filial própria),Filial própria,7753.4,578.45,141.89,69.41,0.0,27.19,27.95,17.35,120
+CTE00146,2026-07-04,Capital (filial própria),Filial própria,289.0,210.48,55.03,25.26,0.0,8.11,10.05,6.31,120
+CTE00533,2026-07-05,Capital (filial própria),Filial própria,554.2,237.66,62.2,28.52,0.0,8.23,8.3,7.13,120
+CTE00772,2026-07-05,Interior Norte (representante),Representante,6130.9,486.66,106.62,58.4,121.66,16.25,17.14,14.6,120
+CTE00007,2026-07-06,Oeste A (representante),Representante,399.9,331.23,274.54,39.75,66.25,13.23,8.02,9.94,120
+CTE00841,2026-07-06,Capital (filial própria),Filial própria,33.0,229.62,61.29,27.55,0.0,8.95,4.97,6.89,120
+CTE00929,2026-07-06,Interior Norte (representante),Representante,457.2,204.43,44.72,24.53,51.11,7.36,8.52,6.13,120
+CTE00359,2026-07-06,Interior Norte (representante),Representante,3411.0,355.6,80.69,42.67,88.9,15.41,11.78,10.67,120
+CTE00130,2026-07-07,Interior Norte (representante),Representante,526.3,243.93,55.23,29.27,60.98,10.08,7.44,7.32,120
+CTE00647,2026-07-07,Capital (filial própria),Filial própria,9789.5,732.52,215.61,87.9,0.0,28.17,36.57,21.98,120
+CTE00155,2026-07-07,Capital (filial própria),Filial própria,5267.3,517.4,143.36,62.09,0.0,19.44,22.19,15.52,120
+CTE00834,2026-07-07,Interior Leste (representante),Representante,5338.7,349.88,97.33,41.99,87.47,16.4,17.09,10.5,120
+CTE00376,2026-07-08,Capital (filial própria),Filial própria,486.6,218.05,53.03,26.17,0.0,9.6,6.8,6.54,120
+CTE00626,2026-07-09,Interior Norte (representante),Representante,4057.0,392.12,98.43,47.05,98.03,13.34,17.76,11.76,120
+CTE00825,2026-07-09,Oeste B (representante),Representante,476.5,349.87,282.59,41.98,69.97,11.88,14.45,10.5,120
+CTE00919,2026-07-09,Capital (filial própria),Filial própria,400.6,169.22,48.93,20.31,0.0,7.59,8.34,5.08,120
+CTE00887,2026-07-10,Capital (filial própria),Filial própria,7807.9,640.78,164.61,76.89,0.0,31.13,16.69,19.22,120
+CTE00629,2026-07-10,Interior Norte (representante),Representante,559.9,278.47,63.18,33.42,69.62,12.58,7.62,8.35,120
+CTE00306,2026-07-10,Interior Norte (representante),Representante,205.7,204.82,48.31,24.58,51.2,7.4,5.04,6.14,120
+CTE00558,2026-07-10,Interior Norte (representante),Representante,158.5,164.68,40.83,19.76,41.17,6.3,6.38,4.94,120
+CTE00889,2026-07-10,Capital (filial própria),Filial própria,479.5,237.14,66.04,28.46,0.0,9.73,8.7,7.11,120
+CTE00934,2026-07-11,Oeste A (representante),Representante,143.5,306.1,273.04,36.73,61.22,10.7,13.54,9.18,120
+CTE00117,2026-07-11,Oeste A (representante),Representante,199.1,265.95,215.95,31.91,53.19,10.86,6.51,7.98,120
+CTE00026,2026-07-11,Capital (filial própria),Filial própria,137.9,193.09,54.53,23.17,0.0,8.73,6.29,5.79,120
+CTE00623,2026-07-13,Sudoeste (representante),Representante,335.9,257.72,161.12,30.93,54.12,11.5,8.61,7.73,120
+CTE00374,2026-07-13,Capital (filial própria),Filial própria,420.4,199.99,50.94,24.0,0.0,6.1,9.82,6.0,120
+CTE00348,2026-07-13,Capital (filial própria),Filial própria,7388.7,556.09,141.55,66.73,0.0,27.34,27.18,16.68,120
+CTE00377,2026-07-13,Sudoeste (representante),Representante,409.5,325.41,200.96,39.05,68.34,13.31,13.08,9.76,120
+CTE00082,2026-07-14,Interior Norte (representante),Representante,132.5,155.28,40.15,18.63,38.82,7.08,4.4,4.66,120
+CTE00425,2026-07-14,Interior Leste (representante),Representante,425.4,244.61,61.69,29.35,61.15,11.92,4.96,7.34,120
+CTE00143,2026-07-14,Sudoeste (representante),Representante,192.6,210.58,128.73,25.27,44.22,6.69,8.81,6.32,120
+CTE00453,2026-07-14,Interior Leste (representante),Representante,161.0,236.81,62.74,28.42,59.2,7.47,7.57,7.1,120
+CTE00842,2026-07-15,Oeste A (representante),Representante,364.2,389.63,322.47,46.76,77.93,17.94,8.19,11.69,120
+CTE00906,2026-07-17,Interior Leste (representante),Representante,212.9,336.23,81.98,40.35,84.06,11.64,9.27,10.09,120
+CTE00113,2026-07-17,Capital (filial própria),Filial própria,3978.5,382.6,102.11,45.91,0.0,17.72,7.78,11.48,120
+CTE00118,2026-07-17,Interior Leste (representante),Representante,177.2,186.68,50.47,22.4,46.67,8.01,5.74,5.6,120
+CTE00428,2026-07-18,Oeste B (representante),Representante,324.7,325.17,282.5,39.02,65.03,11.74,11.85,9.76,120
+CTE00536,2026-07-18,Capital (filial própria),Filial própria,9698.8,625.15,165.28,75.02,0.0,27.16,28.36,18.75,120
+CTE00161,2026-07-18,Capital (filial própria),Filial própria,9617.9,598.13,173.07,71.78,0.0,26.47,12.12,17.94,120
+CTE00081,2026-07-18,Interior Leste (representante),Representante,360.6,262.52,70.96,31.5,65.63,10.16,7.4,7.88,120
+CTE00252,2026-07-19,Oeste B (representante),Representante,125.3,312.46,267.55,37.5,62.49,9.56,11.46,9.37,120
+CTE00122,2026-07-19,Interior Leste (representante),Representante,394.0,292.37,75.6,35.08,73.09,10.33,10.67,8.77,120
+CTE00627,2026-07-19,Oeste A (representante),Representante,497.8,314.4,262.52,37.73,62.88,14.25,12.19,9.43,120
+CTE00387,2026-07-19,Interior Leste (representante),Representante,9216.2,623.34,163.8,74.8,155.84,28.22,21.92,18.7,120
+CTE00633,2026-07-20,Capital (filial própria),Filial própria,504.6,250.85,65.44,30.1,0.0,11.68,6.03,7.53,120
+CTE00576,2026-07-20,Interior Norte (representante),Representante,3352.7,354.05,92.25,42.49,88.51,13.25,16.79,10.62,120
+CTE00669,2026-07-21,Capital (filial própria),Filial própria,330.6,241.18,65.61,28.94,0.0,7.25,9.34,7.24,120
+CTE00497,2026-07-22,Interior Norte (representante),Representante,479.4,216.23,52.7,25.95,54.06,8.3,9.63,6.49,120
+CTE00447,2026-07-22,Sudoeste (representante),Representante,456.2,315.57,187.33,37.87,66.27,9.52,13.52,9.47,120
+CTE00811,2026-07-23,Capital (filial própria),Filial própria,135.5,222.89,59.3,26.75,0.0,10.09,8.67,6.69,120
+CTE00590,2026-07-23,Capital (filial própria),Filial própria,361.8,201.19,52.32,24.14,0.0,9.3,5.85,6.04,120
+CTE00336,2026-07-24,Interior Leste (representante),Representante,57.5,212.91,62.39,25.55,53.23,9.85,5.94,6.39,120
+CTE00085,2026-07-24,Capital (filial própria),Filial própria,403.4,189.74,52.89,22.77,0.0,6.73,4.23,5.69,120
+CTE00253,2026-07-24,Interior Norte (representante),Representante,576.0,202.16,44.12,24.26,50.54,7.4,4.59,6.06,120
+CTE00243,2026-07-25,Capital (filial própria),Filial própria,511.7,156.71,45.52,18.81,0.0,5.52,6.14,4.7,120
+CTE00746,2026-07-25,Interior Norte (representante),Representante,598.6,212.31,55.19,25.48,53.08,8.82,7.62,6.37,120
+CTE00328,2026-07-25,Interior Norte (representante),Representante,3470.1,368.24,84.63,44.19,92.06,12.94,16.35,11.05,120
+CTE00184,2026-07-25,Capital (filial própria),Filial própria,145.8,165.63,42.43,19.88,0.0,5.8,6.62,4.97,120
+CTE00849,2026-07-25,Capital (filial própria),Filial própria,24.6,185.54,45.68,22.26,0.0,6.61,7.54,5.57,120
+CTE00646,2026-07-26,Oeste B (representante),Representante,491.7,320.61,263.98,38.47,64.12,12.0,14.35,9.62,120
+CTE00717,2026-07-26,Interior Norte (representante),Representante,517.8,171.94,45.1,20.63,42.98,7.31,3.96,5.16,120
+CTE00871,2026-07-26,Interior Leste (representante),Representante,386.6,286.32,83.23,34.36,71.58,8.69,13.82,8.59,120
+CTE00672,2026-07-28,Interior Norte (representante),Representante,522.3,260.79,63.52,31.29,65.2,9.87,7.9,7.82,120
+CTE00099,2026-07-28,Capital (filial própria),Filial própria,575.0,227.48,60.04,27.3,0.0,9.55,9.85,6.82,120
+CTE00823,2026-07-28,Capital (filial própria),Filial própria,184.8,236.77,69.01,28.41,0.0,7.83,8.47,7.1,120
+CTE00396,2026-07-28,Interior Norte (representante),Representante,338.2,282.37,61.65,33.88,70.59,11.22,6.31,8.47,120
+CTE00480,2026-07-28,Interior Norte (representante),Representante,141.6,237.82,53.58,28.54,59.46,10.0,10.71,7.13,120
+CTE00922,2026-07-28,Oeste B (representante),Representante,577.1,354.9,261.05,42.59,70.98,15.26,13.88,10.65,120
+CTE00778,2026-07-28,Capital (filial própria),Filial própria,406.7,302.49,78.94,36.3,0.0,13.39,11.94,9.07,120
+CTE00700,2026-07-28,Capital (filial própria),Filial própria,512.7,266.73,79.2,32.01,0.0,10.54,12.74,8.0,120
+CTE00658,2026-07-28,Capital (filial própria),Filial própria,4836.7,369.26,93.8,44.31,0.0,17.83,14.95,11.08,120
+CTE00121,2026-07-28,Interior Norte (representante),Representante,286.8,190.31,45.66,22.84,47.58,8.97,5.38,5.71,120
+CTE00323,2026-07-28,Capital (filial própria),Filial própria,429.3,239.59,58.52,28.75,0.0,11.44,10.43,7.19,120
+CTE00163,2026-07-28,Capital (filial própria),Filial própria,459.6,250.55,68.94,30.07,0.0,8.4,6.29,7.52,120
+CTE00103,2026-07-29,Capital (filial própria),Filial própria,9670.8,619.71,170.76,74.37,0.0,22.74,26.84,18.59,120
+CTE00540,2026-07-29,Oeste B (representante),Representante,168.4,343.27,265.18,41.19,68.65,13.0,15.63,10.3,120
+CTE00619,2026-07-29,Capital (filial própria),Filial própria,193.1,174.81,48.97,20.98,0.0,6.61,5.04,5.24,120
+CTE00244,2026-07-29,Interior Norte (representante),Representante,579.1,204.06,50.24,24.49,51.02,6.46,8.6,6.12,120
+CTE00712,2026-07-29,Interior Leste (representante),Representante,307.3,191.07,53.27,22.93,47.77,7.9,8.79,5.73,120
+CTE00556,2026-07-29,Capital (filial própria),Filial própria,489.4,282.14,80.38,33.86,0.0,13.7,11.53,8.46,120
+CTE00461,2026-07-29,Interior Norte (representante),Representante,560.7,203.78,45.37,24.45,50.94,7.5,4.75,6.11,120
+CTE00506,2026-07-29,Oeste A (representante),Representante,4730.9,583.65,463.02,70.04,116.73,22.41,13.3,17.51,120
+CTE00116,2026-07-29,Oeste B (representante),Representante,330.3,340.68,271.5,40.88,68.14,14.19,11.82,10.22,120
+CTE00172,2026-07-29,Interior Norte (representante),Representante,6137.8,454.37,114.32,54.52,113.59,20.94,14.73,13.63,120
+CTE00593,2026-07-29,Capital (filial própria),Filial própria,33.9,215.33,52.68,25.84,0.0,7.87,4.47,6.46,120
+CTE00318,2026-07-29,Interior Leste (representante),Representante,121.3,173.88,48.29,20.87,43.47,6.66,5.06,5.22,120
+CTE00349,2026-07-29,Interior Leste (representante),Representante,101.0,264.49,77.36,31.74,66.12,12.71,8.3,7.93,120
+CTE00200,2026-07-29,Capital (filial própria),Filial própria,156.7,201.82,59.0,24.22,0.0,6.8,5.47,6.05,120
+CTE00069,2026-07-29,Capital (filial própria),Filial própria,6307.3,423.53,106.04,50.82,0.0,13.65,14.32,12.71,120
+CTE00075,2026-07-29,Capital (filial própria),Filial própria,45.4,217.55,53.88,26.11,0.0,8.39,6.59,6.53,120
+CTE00240,2026-07-29,Capital (filial própria),Filial própria,552.3,236.0,62.92,28.32,0.0,10.36,11.07,7.08,120
+CTE00205,2026-07-30,Capital (filial própria),Filial própria,372.6,204.52,53.09,24.54,0.0,8.6,8.55,6.14,120
+CTE00055,2026-07-30,Interior Leste (representante),Representante,233.7,245.76,64.13,29.49,61.44,7.49,5.71,7.37,120
+CTE00386,2026-07-30,Sudoeste (representante),Representante,88.2,298.22,199.77,35.79,62.63,10.38,7.46,8.95,120
+CTE00274,2026-07-30,Interior Leste (representante),Representante,278.0,184.95,46.14,22.19,46.24,8.0,7.01,5.55,120
+CTE00108,2026-07-30,Capital (filial própria),Filial própria,3991.5,431.77,121.13,51.81,0.0,16.76,11.96,12.95,120
+CTE00079,2026-07-30,Interior Norte (representante),Representante,225.5,280.49,60.9,33.66,70.12,10.51,10.35,8.41,120
+CTE00342,2026-07-30,Sudoeste (representante),Representante,25.8,300.85,185.11,36.1,63.18,9.93,12.76,9.03,120
+CTE00748,2026-07-30,Interior Norte (representante),Representante,530.9,247.56,55.83,29.71,61.89,11.57,5.39,7.43,120
+CTE00439,2026-07-30,Interior Leste (representante),Representante,63.2,278.42,72.06,33.41,69.6,9.05,11.51,8.35,120
+CTE00675,2026-07-30,Interior Leste (representante),Representante,308.5,255.72,75.01,30.69,63.93,11.52,11.45,7.67,120
+CTE00405,2026-07-30,Sudoeste (representante),Representante,32.0,317.23,184.93,38.07,66.62,9.52,12.03,9.52,120
+CTE00025,2026-07-30,Oeste A (representante),Representante,79.9,367.37,335.83,44.08,73.47,12.6,14.65,11.02,120
+CTE00538,2026-07-30,Capital (filial própria),Filial própria,567.3,228.62,66.89,27.43,0.0,11.32,8.47,6.86,120
+CTE00817,2026-07-30,Fronteira (filial própria),Filial própria,134.6,392.32,335.67,47.08,0.0,15.17,14.5,11.77,120
+CTE00420,2026-07-31,Fronteira (filial própria),Filial própria,92.7,347.16,276.61,41.66,0.0,15.22,13.63,10.41,120
+CTE00839,2026-07-31,Interior Norte (representante),Representante,372.9,198.08,48.54,23.77,49.52,8.01,7.1,5.94,120
+CTE00332,2026-07-31,Capital (filial própria),Filial própria,161.8,182.58,50.4,21.91,0.0,6.42,6.39,5.48,120
+CTE00394,2026-07-31,Interior Leste (representante),Representante,187.0,129.07,31.69,15.49,32.27,4.94,2.8,3.87,120
+CTE00474,2026-07-31,Capital (filial própria),Filial própria,482.8,251.51,72.04,30.18,0.0,11.2,10.97,7.55,120
+CTE00560,2026-07-31,Interior Norte (representante),Representante,69.5,227.31,52.12,27.28,56.83,10.46,5.54,6.82,120
+CTE00592,2026-07-31,Interior Norte (representante),Representante,5815.0,470.48,124.14,56.46,117.62,21.49,18.97,14.11,120
+CTE00378,2026-07-31,Interior Norte (representante),Representante,125.0,305.08,74.53,36.61,76.27,14.13,12.06,9.15,120
+CTE00690,2026-07-31,Interior Norte (representante),Representante,189.1,189.49,41.81,22.74,47.37,7.31,8.75,5.68,120
+CTE00156,2026-07-31,Interior Leste (representante),Representante,466.9,251.01,63.08,30.12,62.75,12.38,7.08,7.53,120
+CTE00347,2026-07-31,Sudoeste (representante),Representante,4833.3,490.36,310.03,58.84,102.98,22.94,20.82,14.71,120
+CTE00235,2026-08-01,Sudoeste (representante),Representante,6529.5,491.83,295.69,59.02,103.28,22.1,23.84,14.75,120
+CTE00214,2026-08-01,Oeste A (representante),Representante,7291.8,661.73,552.63,79.41,132.35,27.79,28.01,19.85,120
+CTE00612,2026-08-02,Interior Leste (representante),Representante,475.8,201.48,53.18,24.18,50.37,9.9,5.8,6.04,120
+CTE00588,2026-08-02,Capital (filial própria),Filial própria,200.2,205.07,58.51,24.61,0.0,8.51,4.87,6.15,120
+CTE00153,2026-08-02,Capital (filial própria),Filial própria,154.5,177.05,50.55,21.25,0.0,7.1,5.55,5.31,120
+CTE00114,2026-08-02,Interior Norte (representante),Representante,359.4,258.74,59.23,31.05,64.68,12.48,5.45,7.76,120
+CTE00217,2026-08-03,Capital (filial própria),Filial própria,251.7,194.91,49.14,23.39,0.0,7.82,6.69,5.85,120
+CTE00352,2026-08-03,Capital (filial própria),Filial própria,554.4,246.01,62.11,29.52,0.0,11.79,7.0,7.38,120
+CTE00751,2026-08-03,Capital (filial própria),Filial própria,179.2,197.19,51.57,23.66,0.0,7.87,7.63,5.92,120
+CTE00375,2026-08-03,Capital (filial própria),Filial própria,92.0,149.29,36.78,17.91,0.0,6.79,5.11,4.48,120
+CTE00215,2026-08-04,Interior Leste (representante),Representante,3098.9,299.98,82.54,36.0,75.0,9.64,11.03,9.0,120
+CTE00660,2026-08-04,Capital (filial própria),Filial própria,174.1,176.18,44.29,21.14,0.0,6.17,8.6,5.29,120
+CTE00697,2026-08-04,Interior Leste (representante),Representante,293.2,162.69,41.38,19.52,40.67,7.16,7.43,4.88,120
+CTE00141,2026-08-05,Interior Norte (representante),Representante,4993.7,419.18,98.38,50.3,104.8,13.01,18.48,12.58,120
+CTE00232,2026-08-05,Interior Norte (representante),Representante,8296.5,631.23,152.46,75.75,157.81,19.43,31.41,18.94,120
+CTE00429,2026-08-05,Capital (filial própria),Filial própria,201.1,361.01,89.15,43.32,0.0,15.95,14.76,10.83,120
+CTE00870,2026-08-05,Capital (filial própria),Filial própria,290.4,232.82,58.87,27.94,0.0,7.01,7.09,6.98,120
+CTE00584,2026-08-06,Capital (filial própria),Filial própria,156.3,210.37,61.35,25.24,0.0,8.87,7.86,6.31,120
+CTE00008,2026-08-06,Oeste A (representante),Representante,264.7,315.76,285.11,37.89,63.15,15.47,10.46,9.47,120
+CTE00028,2026-08-06,Capital (filial própria),Filial própria,246.8,161.4,44.4,19.37,0.0,7.35,6.84,4.84,120
+CTE00129,2026-08-07,Capital (filial própria),Filial própria,432.5,229.75,64.3,27.57,0.0,8.49,4.84,6.89,120
+CTE00528,2026-08-09,Sudoeste (representante),Representante,550.1,302.8,185.83,36.34,63.59,10.38,10.14,9.08,120
+CTE00136,2026-08-09,Capital (filial própria),Filial própria,152.4,255.31,73.28,30.64,0.0,7.68,5.31,7.66,120
+CTE00501,2026-08-09,Interior Leste (representante),Representante,29.4,213.4,62.89,25.61,53.35,9.18,7.26,6.4,120
+CTE00013,2026-08-09,Interior Leste (representante),Representante,9327.3,692.61,178.56,83.11,173.15,25.31,31.96,20.78,120
+CTE00018,2026-08-11,Capital (filial própria),Filial própria,8073.7,547.69,147.26,65.72,0.0,20.65,21.62,16.43,120
+CTE00865,2026-08-12,Capital (filial própria),Filial própria,512.8,139.34,38.55,16.72,0.0,5.87,5.76,4.18,120
+CTE00682,2026-08-12,Capital (filial própria),Filial própria,19.7,168.21,41.88,20.19,0.0,6.11,3.93,5.05,120
+CTE00565,2026-08-12,Interior Leste (representante),Representante,186.7,216.22,56.02,25.95,54.06,10.4,4.65,6.49,120
+CTE00598,2026-08-13,Interior Leste (representante),Representante,456.4,250.99,70.77,30.12,62.75,8.35,8.75,7.53,120
+CTE00667,2026-08-13,Oeste A (representante),Representante,3288.8,397.02,363.74,47.64,79.4,17.26,13.55,11.91,120
+CTE00860,2026-08-15,Interior Norte (representante),Representante,6675.7,521.26,126.67,62.55,130.32,23.03,13.2,15.64,120
+CTE00068,2026-08-15,Capital (filial própria),Filial própria,514.1,251.94,70.14,30.23,0.0,11.74,6.91,7.56,120
+CTE00035,2026-08-16,Interior Norte (representante),Representante,7981.9,603.59,142.78,72.43,150.9,19.86,14.15,18.11,120
+CTE00759,2026-08-16,Capital (filial própria),Filial própria,127.4,189.52,49.83,22.74,0.0,7.31,7.08,5.69,120
+CTE00709,2026-08-17,Interior Norte (representante),Representante,377.4,256.0,60.36,30.72,64.0,9.73,8.23,7.68,120
+CTE00234,2026-08-17,Interior Leste (representante),Representante,9499.7,697.2,196.76,83.66,174.3,27.89,34.08,20.92,120
+CTE00223,2026-08-17,Interior Leste (representante),Representante,4955.5,448.74,127.63,53.85,112.18,18.68,10.7,13.46,120
+CTE00073,2026-08-18,Oeste B (representante),Representante,105.0,272.5,231.32,32.7,54.5,11.19,13.46,8.17,120
+CTE00518,2026-08-19,Interior Leste (representante),Representante,6693.5,565.1,144.69,67.81,141.28,19.29,17.87,16.95,120
+CTE00797,2026-08-19,Capital (filial própria),Filial própria,216.5,247.76,73.35,29.73,0.0,11.35,12.38,7.43,120
+CTE00580,2026-08-19,Capital (filial própria),Filial própria,9609.0,611.58,175.66,73.39,0.0,30.1,19.71,18.35,120
+CTE00012,2026-08-20,Fronteira (filial própria),Filial própria,319.9,339.37,242.19,40.72,0.0,16.39,7.23,10.18,120
+CTE00036,2026-08-20,Capital (filial própria),Filial própria,140.9,191.06,46.59,22.93,0.0,7.45,7.45,5.73,120
+CTE00671,2026-08-21,Capital (filial própria),Filial própria,3110.6,326.1,79.35,39.13,0.0,14.38,8.89,9.78,120
+CTE00362,2026-08-22,Capital (filial própria),Filial própria,423.7,184.24,50.37,22.11,0.0,9.01,4.33,5.53,120
+CTE00339,2026-08-22,Capital (filial própria),Filial própria,94.5,214.09,52.65,25.69,0.0,6.8,9.85,6.42,120
+CTE00239,2026-08-22,Capital (filial própria),Filial própria,8353.3,685.05,188.69,82.21,0.0,28.62,29.64,20.55,120
+CTE00526,2026-08-23,Capital (filial própria),Filial própria,260.4,222.37,61.63,26.68,0.0,11.0,9.31,6.67,120
+CTE00015,2026-08-23,Interior Norte (representante),Representante,254.8,245.16,56.67,29.42,61.29,10.76,5.47,7.35,120
+CTE00419,2026-08-23,Capital (filial própria),Filial própria,6474.0,474.47,134.6,56.94,0.0,19.45,23.34,14.23,120
+CTE00795,2026-08-24,Capital (filial própria),Filial própria,40.6,175.3,45.68,21.04,0.0,6.46,6.52,5.26,120
+CTE00490,2026-08-24,Interior Norte (representante),Representante,317.3,244.3,58.52,29.32,61.08,10.87,7.43,7.33,120
+CTE00563,2026-08-24,Oeste B (representante),Representante,311.6,314.95,270.54,37.79,62.99,10.17,8.45,9.45,120
+CTE00469,2026-08-24,Capital (filial própria),Filial própria,60.5,219.69,54.61,26.36,0.0,8.58,10.93,6.59,120
+CTE00877,2026-08-24,Capital (filial própria),Filial própria,577.5,221.45,64.72,26.57,0.0,9.16,5.79,6.64,120
+CTE00903,2026-08-25,Capital (filial própria),Filial própria,275.9,292.57,73.83,35.11,0.0,9.93,14.62,8.78,120
+CTE00115,2026-08-25,Capital (filial própria),Filial própria,161.7,230.32,64.57,27.64,0.0,10.53,10.08,6.91,120
+CTE00730,2026-08-25,Interior Norte (representante),Representante,53.5,209.32,51.16,25.12,52.33,6.95,8.22,6.28,120
+CTE00582,2026-08-26,Interior Norte (representante),Representante,4643.9,420.37,92.36,50.44,105.09,20.79,19.33,12.61,120
+CTE00937,2026-08-26,Sudoeste (representante),Representante,7548.8,607.05,413.86,72.85,127.48,29.11,28.25,18.21,120
+CTE00529,2026-08-26,Oeste A (representante),Representante,278.4,280.59,226.05,33.67,56.12,9.77,12.44,8.42,120
+CTE00754,2026-08-27,Interior Norte (representante),Representante,139.8,214.21,49.83,25.71,53.55,7.77,8.22,6.43,120
+CTE00299,2026-08-27,Oeste A (representante),Representante,516.5,335.5,279.87,40.26,67.1,10.1,8.44,10.06,120
+CTE00882,2026-08-27,Interior Leste (representante),Representante,545.1,272.21,66.37,32.67,68.05,11.05,5.65,8.17,120
+CTE00087,2026-08-27,Interior Leste (representante),Representante,199.7,224.39,58.08,26.93,56.1,9.15,7.56,6.73,120
+CTE00465,2026-08-28,Interior Norte (representante),Representante,7656.5,566.41,134.87,67.97,141.6,17.5,16.55,16.99,120
+CTE00004,2026-08-28,Interior Leste (representante),Representante,4087.8,432.12,118.66,51.85,108.03,17.95,8.67,12.96,120
+CTE00628,2026-08-28,Capital (filial própria),Filial própria,546.3,156.84,39.5,18.82,0.0,5.49,5.1,4.71,120
+CTE00939,2026-08-28,Fronteira (filial própria),Filial própria,215.9,378.39,274.91,45.41,0.0,16.61,11.03,11.35,120
+CTE00441,2026-08-29,Oeste B (representante),Representante,218.1,292.66,215.51,35.12,58.53,11.26,8.52,8.78,120
+CTE00847,2026-08-29,Capital (filial própria),Filial própria,186.7,171.92,48.6,20.63,0.0,7.89,4.15,5.16,120
+CTE00247,2026-08-29,Interior Leste (representante),Representante,3660.4,348.96,92.99,41.88,87.24,14.99,14.53,10.47,120
+CTE00614,2026-08-29,Sudoeste (representante),Representante,180.0,326.7,207.57,39.2,68.61,12.18,9.07,9.8,120
+CTE00925,2026-08-29,Capital (filial própria),Filial própria,477.5,193.53,52.63,23.22,0.0,8.87,7.23,5.81,120
+CTE00038,2026-08-29,Interior Norte (representante),Representante,7223.8,522.19,125.34,62.66,130.55,19.51,21.19,15.67,120
+CTE00555,2026-08-29,Capital (filial própria),Filial própria,528.0,251.27,65.91,30.15,0.0,9.54,5.22,7.54,120
+CTE00940,2026-08-29,Capital (filial própria),Filial própria,421.9,249.86,62.07,29.98,0.0,11.46,6.03,7.5,120
+CTE00398,2026-08-29,Capital (filial própria),Filial própria,483.1,257.89,62.73,30.95,0.0,11.5,12.27,7.74,120
+CTE00519,2026-08-29,Capital (filial própria),Filial própria,89.7,246.02,63.27,29.52,0.0,11.45,9.03,7.38,120
+CTE00269,2026-08-29,Capital (filial própria),Filial própria,169.7,211.21,53.14,25.35,0.0,10.38,9.28,6.34,120
+CTE00573,2026-08-29,Interior Norte (representante),Representante,398.8,294.04,72.8,35.28,73.51,10.35,10.49,8.82,120
+CTE00789,2026-08-29,Oeste A (representante),Representante,484.7,367.24,296.5,44.07,73.45,13.47,15.77,11.02,120
+CTE00104,2026-08-29,Sudoeste (representante),Representante,7555.6,614.29,380.59,73.71,129.0,21.39,28.24,18.43,120
+CTE00119,2026-08-29,Interior Norte (representante),Representante,7300.7,622.67,161.06,74.72,155.67,22.26,15.54,18.68,120
+CTE00892,2026-08-29,Sudoeste (representante),Representante,121.5,277.64,190.8,33.32,58.3,10.36,6.36,8.33,120
+CTE00610,2026-08-30,Interior Norte (representante),Representante,477.2,170.05,44.32,20.41,42.51,6.37,6.76,5.1,120
+CTE00064,2026-08-30,Oeste A (representante),Representante,407.4,284.07,240.83,34.09,56.81,9.8,8.4,8.52,120
+CTE00203,2026-08-30,Interior Norte (representante),Representante,8648.6,587.82,135.74,70.54,146.96,18.69,28.66,17.63,120
+CTE00213,2026-08-30,Capital (filial própria),Filial própria,154.2,256.28,72.02,30.75,0.0,8.05,7.67,7.69,120
+CTE00663,2026-08-30,Capital (filial própria),Filial própria,592.9,152.37,43.76,18.28,0.0,5.97,3.18,4.57,120
+CTE00653,2026-08-30,Interior Leste (representante),Representante,10.4,256.62,71.48,30.79,64.16,9.72,9.73,7.7,120
+CTE00102,2026-08-30,Interior Leste (representante),Representante,6124.7,538.96,148.34,64.68,134.74,20.89,20.61,16.17,120
+CTE00319,2026-08-30,Capital (filial própria),Filial própria,55.2,197.82,56.91,23.74,0.0,7.07,5.85,5.93,120
+CTE00242,2026-08-30,Oeste A (representante),Representante,550.5,327.81,301.08,39.34,65.56,10.12,10.49,9.83,120
+CTE00814,2026-08-30,Interior Norte (representante),Representante,3976.5,377.89,81.8,45.35,94.47,14.46,9.95,11.34,120
+CTE00899,2026-08-30,Capital (filial própria),Filial própria,192.6,302.11,85.72,36.25,0.0,13.59,8.96,9.06,120
+CTE00402,2026-08-30,Fronteira (filial própria),Filial própria,336.3,311.79,240.64,37.41,0.0,11.63,11.56,9.35,120
+CTE00609,2026-08-30,Interior Leste (representante),Representante,22.1,222.4,59.51,26.69,55.6,9.65,9.48,6.67,120
+CTE00488,2026-08-30,Capital (filial própria),Filial própria,531.0,205.33,59.54,24.64,0.0,7.53,7.78,6.16,120
+CTE00897,2026-08-30,Capital (filial própria),Filial própria,157.6,203.61,51.29,24.43,0.0,9.45,7.41,6.11,120
+CTE00040,2026-08-30,Interior Leste (representante),Representante,84.8,214.1,58.41,25.69,53.52,8.61,8.95,6.42,120
+CTE00838,2026-08-30,Sudoeste (representante),Representante,571.8,342.33,233.8,41.08,71.89,13.71,14.41,10.27,120
+CTE00535,2026-08-31,Capital (filial própria),Filial própria,129.6,239.66,62.7,28.76,0.0,9.02,7.91,7.19,120
+CTE00752,2026-08-31,Capital (filial própria),Filial própria,86.7,257.15,74.17,30.86,0.0,10.63,5.51,7.71,120
+CTE00259,2026-08-31,Capital (filial própria),Filial própria,5899.2,488.04,141.9,58.56,0.0,21.53,12.31,14.64,120
+CTE00084,2026-08-31,Capital (filial própria),Filial própria,530.3,171.28,48.79,20.55,0.0,5.95,8.17,5.14,120
+CTE00308,2026-08-31,Interior Leste (representante),Representante,43.6,227.18,60.31,27.26,56.8,7.86,8.62,6.82,120
+CTE00768,2026-08-31,Capital (filial própria),Filial própria,104.2,227.12,62.81,27.25,0.0,10.25,10.22,6.81,120
+CTE00322,2026-08-31,Interior Norte (representante),Representante,406.5,197.71,45.5,23.73,49.43,8.36,9.3,5.93,120
